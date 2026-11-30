@@ -28,6 +28,7 @@ jobs:
       #  - root paths "/assets/..." become "./assets/..." (site lives under /chilloutprod/)
       #  - editor content and images come from the pages-snapshot/ folder
       #    instead of /api/editor (update pages-snapshot/ to refresh them)
+      #  - the social preview image points to this GitHub site instead of Netlify
       - name: Prepare public folder for GitHub Pages
         run: |
           mkdir -p _site
@@ -37,8 +38,10 @@ jobs:
           sed -i -E "s#([\"'\`(])/assets/#\1./assets/#g" _site/index.html
           sed -i "s#/api/editor/content#./content.json#g" _site/index.html
           sed -i "s#/api/editor/images/#./images/#g" _site/assets/catalog.mjs
+          sed -i "s#https://chillout-media.netlify.app/assets/#https://bassemhachani.github.io/chilloutprod/assets/#g" _site/index.html
           grep -q "./content.json" _site/index.html
           grep -q "./images/" _site/assets/catalog.mjs
+          ! grep -q "netlify.app" _site/index.html
           touch _site/.nojekyll
 
       - uses: actions/configure-pages@v5
