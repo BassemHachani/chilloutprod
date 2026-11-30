@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="same-origin">
+  <title>Content Studio | Chillout Prod</title>
+  <link rel="icon" href="/assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="/admin/studio.css">
+  <script type="module" src="/admin/editor.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="brand" href="/admin/" aria-label="Chillout Prod Content Studio">
+      <img src="/assets/chillout-prod-mark.svg" width="40" height="40" alt="">
+      <span>CHILLOUT PROD<small>EDITORIAL WORKSPACE</small></span>
+    </a>
+    <a class="site-link" href="/" target="_blank" rel="noopener">View site <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+    <div class="intro">
+      <p class="eyebrow">01 / WEBSITE CONTENT</p>
+      <h1>Content <em>Studio.</em></h1>
+      <p>Make the site yours. Rewrite copy, replace placeholder artwork and add videos without touching code.</p>
+    </div>
+    <section id="account" class="account panel" aria-labelledby="account-title">
+      <p class="eyebrow">PRIVATE ACCESS</p>
+      <h2 id="account-title">Sign in to edit</h2>
+      <form id="login" hidden>
+        <label>Email<input id="email" type="email" autocomplete="username" required></label>
+        <label>Password<input id="password" type="password" autocomplete="current-password" required></label>
+        <button class="primary" type="submit">Sign in</button>
+        <div class="account-options"><button type="button" id="setup">Set up access</button><button type="button" id="forgot">Forgot password</button></div>
+      </form>
+      <form id="set-password" hidden>
+        <label>New password<input id="new-password" type="password" minlength="8" autocomplete="new-password" required></label>
+        <button class="primary" type="submit">Set password</button>
+      </form>
+      <p id="account-status" role="status">Checking your session…</p>
+      <noscript>Enable JavaScript to use the content editor.</noscript>
+    </section>
+    <section id="workspace" hidden aria-label="Content editor">
+      <div class="publish-bar panel">
+        <div><p class="eyebrow">PUBLISHING</p><p id="publish-status" role="status"></p></div>
+        <div class="actions"><button id="signout" type="button">Sign out</button><button id="publish" type="button" class="primary" disabled>Publish changes</button></div>
+      </div>
+      <div class="workspace-grid">
+        <nav class="panel section-menu" id="sections" aria-label="Content sections"></nav>
+        <div id="panels"></div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

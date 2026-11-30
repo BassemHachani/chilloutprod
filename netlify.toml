@@ -1,0 +1,6 @@
+[build]
+  command = "npm run bundle:editor"
+  publish = "public"
+
+[server]
+  path = "/api/editor/*"

@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chillout Prod — Digital Solution · Cinema-Grade Media Production, Istanbul</title>
+<meta name='description' content='Chillout Prod — Digital Solution. Istanbul-based media production, post-production and digital content studio by Chillout Seyahat ve Eğlence Hizmetleri Ltd. Şti. Cinema-grade work, zero geographic limits.'>
+<link rel="icon" type="image/svg+xml" href="/assets/chillout-prod-mark.svg">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel='apple-touch-icon' href='/assets/favicon.png'>
+<meta property='og:title' content='Chillout Prod'>
+<meta property='og:description' content='Remote video production, post-production and digital growth for brands, creators and agencies worldwide.'>
+<meta property='og:type' content='website'>
+<meta property='og:image' content='https://chillout-media.netlify.app/assets/chillout-prod-logo.png'>
+<meta name='twitter:card' content='summary_large_image'>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>
+const authHash = new URLSearchParams(location.hash.slice(1));
+if (['confirmation_token','invite_token','recovery_token','email_change_token'].some(key => authHash.has(key))) {
+  location.replace('/admin/' + location.hash);
+}
+</script>
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{obs:'#09090B',card:'#121216',amber:'#FF7A1F',cyan:'#2FD2FF',plum:'#7B3FE4',magenta:'#E6358F',royal:'#2F5BFF'},fontFamily:{sans:['"Plus Jakarta Sans"','system-ui','sans-serif'],mono:['"JetBrains Mono"','ui-monospace','monospace']}}}}
+</script>
+<style>
+:root{color-scheme:dark;--bg:#09090B;--card:#121216;--line:rgba(255,255,255,.08);--amber:#FF7A1F;--cyan:#2FD2FF;--violet:#7B3FE4;--magenta:#E6358F;--royal:#2F5BFF;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:90px}
+body{background:var(--bg);color:#e4e4e7;font-family:'Plus Jakarta Sans',system-ui,sans-serif}
+h1,h2,h3{letter-spacing:-.03em}
+.bd{border:1px solid var(--line)}
+.glass{background:rgba(9,9,11,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.grid-bg{background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(ellipse at 50% 30%,#000 20%,transparent 70%);mask-image:radial-gradient(ellipse at 50% 30%,#000 20%,transparent 70%)}
+@keyframes glow{0%,100%{opacity:.35;transform:scale(1)}50%{opacity:.6;transform:scale(1.08)}}
+.glow{animation:glow 7s ease-in-out infinite}
+@keyframes pulse2{0%,100%{box-shadow:0 0 0 0 rgba(255,122,31,.5)}50%{box-shadow:0 0 0 10px rgba(255,122,31,0)}}
+.hl{border-color:var(--amber)!important;animation:pulse2 1s ease-in-out 2}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:rgba(255,122,31,.4)}
+.tab-on{background:var(--amber);color:#09090B}
+.mega{display:none}
+.nav-item:hover .mega,.nav-item:focus-within .mega,.nav-item.open .mega{display:block}
+.nav-item.shut .mega{display:none!important}
+.nav-item:hover .chev,.nav-item:focus-within .chev,.nav-item.open .chev{transform:rotate(180deg)}.nav-item.shut .chev{transform:none}
+@keyframes megaIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.mega>.card{animation:megaIn .18s ease-out}
+.chev{transition:transform .2s}.open .chev{transform:rotate(180deg)}
+.acc{display:none}.open+.acc{display:block}
+.mono{font-family:'JetBrains Mono',monospace}
+.on-air{animation:glow 2s infinite}
+:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+.kb{animation:kb 7s ease-out forwards}@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.13)}}
+.zoom{transition:transform .6s}.mt{animation:pan 6s ease-in-out infinite alternate}@keyframes pan{from{object-position:0% 50%}to{object-position:100% 50%}}.card:hover .zoom{transform:scale(1.07)}
+.brand-text{background:linear-gradient(90deg,#2FD2FF,#2F5BFF 30%,#7B3FE4 55%,#E6358F 75%,#FF7A1F);-webkit-background-clip:text;background-clip:text;color:transparent}
+#strip{scrollbar-width:none}#strip::-webkit-scrollbar{display:none}
+</style>
+</head>
+<body class="antialiased">
+
+<header class="sticky z-50 glass border-b border-white/[.08]" style="top:env(safe-area-inset-top,0px)">
+  <div class="max-w-7xl mx-auto px-5 h-16 flex items-center justify-between gap-6">
+    <a href="#top" onclick="goTop(event)" class="flex items-center gap-2.5 font-extrabold tracking-tight">
+      <img src="/assets/chillout-prod-mark.svg" alt="" width="64" height="64" class="h-10 w-10"><span class="leading-none"><span class="block text-lg brand-text">CHILLOUT PROD</span><span class="block mono text-[10px] font-medium text-zinc-400 tracking-widest">DIGITAL SOLUTION</span></span><span class="sr-only">Chillout Prod — Digital Solution</span>
+    </a>
+    <nav class="hidden xl:flex self-stretch items-stretch gap-0 text-[13px] font-medium" id="deskNav" aria-label="Main"></nav>
+    <div class="flex items-center gap-3">
+      <button onclick="go('brief')" class="hidden sm:inline-flex items-center gap-2 bg-amber text-obs font-bold text-sm px-4 py-2 rounded-lg hover:brightness-110">Start a Project <span id="navCount" class="mono text-xs bg-obs/15 rounded px-1.5">0</span></button>
+      <button id="burger" class="xl:hidden bd rounded-lg w-10 h-10 grid place-items-center" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+  <div id="mobNav" class="xl:hidden hidden border-t border-white/[.08] max-h-[75vh] overflow-y-auto px-5 py-3"></div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="relative overflow-hidden">
+  <div class="absolute inset-0 grid-bg"></div>
+  <div class="glow absolute -top-40 left-1/2 -translate-x-1/2 w-[780px] h-[480px] rounded-full bg-amber/25 blur-[120px]"></div>
+  <div class="glow absolute top-40 -right-40 w-[420px] h-[420px] rounded-full bg-cyan/15 blur-[110px]"></div>
+  <div class="relative max-w-7xl mx-auto px-5 pt-20 pb-16 md:pt-28">
+    <span class="mono inline-flex items-center gap-2 text-[11px] tracking-wider text-cyan bd rounded-full px-3 py-1.5 bg-cyan/5"><span class="w-2 h-2 rounded-full bg-cyan on-air"></span><span id="heroEyebrow">ISTANBUL HQ • GLOBAL REMOTE STUDIO • 24/7 CLOUD PIPELINE</span></span>
+    <h1 class="mt-7 text-5xl md:text-7xl font-extrabold leading-[1.02] max-w-4xl"><span id="heroTitle">Cinema-Grade Production.</span> <span id="heroAccent" class="text-amber">Zero Geographic Limits.</span></h1>
+    <p id="heroDescription" class="mt-6 max-w-2xl text-lg text-zinc-400">Chillout Prod is an Istanbul-based digital solution studio delivering end-to-end remote video production, post-production and digital growth for brands, creators and agencies worldwide — one cloud pipeline, one crew network, one team accountable for the result.</p>
+    <div class="mt-9 flex flex-wrap gap-3">
+      <button id="heroServices" onclick="go('services')" class="bg-amber text-obs font-bold px-6 py-3 rounded-lg hover:brightness-110">Explore Services</button>
+      <button id="heroBrief" onclick="go('brief')" class="bd px-6 py-3 rounded-lg font-semibold hover:bg-white/5">Build a Project Brief</button>
+      <button id="heroReel" onclick="go('reel')" class="px-6 py-3 rounded-lg font-semibold text-cyan hover:bg-cyan/10">▶ Watch the Reel</button>
+    </div>
+    <div id="heroStats" class="mt-16 grid grid-cols-2 md:grid-cols-4 gap-px bg-white/[.08] bd rounded-xl overflow-hidden">
+      <div class="bg-obs p-5"><div class="mono text-amber text-xl font-medium">4K/8K RAW</div><div class="text-sm text-zinc-400 mt-1">Cloud Workflow</div></div>
+      <div class="bg-obs p-5"><div class="mono text-amber text-xl font-medium">48h</div><div class="text-sm text-zinc-400 mt-1">Rapid Turnaround</div></div>
+      <div class="bg-obs p-5"><div class="mono text-amber text-xl font-medium">Global</div><div class="text-sm text-zinc-400 mt-1">Crew Network</div></div>
+      <div class="bg-obs p-5"><div class="mono text-amber text-xl font-medium">Full-Stack</div><div class="text-sm text-zinc-400 mt-1">Media</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- REEL -->
+<section id="reel" class="max-w-7xl mx-auto px-5 pb-8">
+  <div><p class="mono text-xs text-amber tracking-widest">// SERVICES REEL</p><h2 class="mt-3 text-3xl md:text-4xl font-extrabold">See every service in motion.</h2></div>
+  <div id="stage" class="mt-6 relative aspect-[4/5] sm:aspect-video rounded-2xl overflow-hidden bd bg-card">
+    <img id="rImg" alt="" class="absolute inset-0 w-full h-full object-cover transition-opacity duration-300">
+    <div class="absolute inset-0 bg-gradient-to-t from-obs via-obs/30 to-obs/40"></div>
+    <div class="absolute top-4 left-4 right-4 flex justify-between mono text-xs"><span class="flex items-center gap-2 bg-obs/60 rounded px-2 py-1"><span class="w-2 h-2 rounded-full bg-red-500 on-air"></span>REC <span id="rTc">00:00:00:00</span></span><span id="rTag" class="bg-obs/60 rounded px-2 py-1 text-cyan"></span></div>
+    <div class="absolute bottom-0 left-0 right-0 p-5 md:p-8">
+      <p id="rCat" class="mono text-[11px] text-amber uppercase tracking-wider"></p>
+      <h3 id="rTitle" class="mt-1 text-2xl md:text-4xl font-extrabold"></h3>
+      <p id="rDesc" class="mt-2 max-w-xl text-sm md:text-base text-zinc-300"></p>
+      <div class="mt-4 flex flex-wrap items-center gap-2">
+        <button id="reelVideo" type="button" hidden class="bg-amber text-obs font-bold text-sm px-4 py-2 rounded-lg">▶ Play video</button>
+        <button id="reelService" class="bg-amber text-obs font-bold text-sm px-4 py-2 rounded-lg">View service</button>
+        <button id="rAddB" class="bd bg-obs/60 text-sm font-bold px-4 py-2 rounded-lg"><span id="rAdd">+ Add to Brief</span></button>
+        <span class="flex-1"></span>
+        <button id="reelPrevious" class="bd bg-obs/60 w-10 h-10 rounded-lg" aria-label="Previous">‹</button>
+        <button id="rPlay" class="bd bg-obs/60 w-10 h-10 rounded-lg" aria-label="Pause or resume slideshow">❚❚</button>
+        <button id="reelNext" class="bd bg-obs/60 w-10 h-10 rounded-lg" aria-label="Next">›</button>
+      </div>
+    </div>
+    <div class="absolute bottom-0 left-0 h-1 bg-amber" id="rBar" style="width:0"></div>
+  </div>
+  <div id="strip" class="mt-3 flex gap-2 overflow-x-auto pb-1"></div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="max-w-7xl mx-auto px-5 py-20">
+  <p class="mono text-xs text-amber tracking-widest">// SERVICES</p>
+  <h2 class="mt-3 text-4xl md:text-5xl font-extrabold">Fifteen ways to ship better media.</h2>
+  <div id="tabs" class="mt-8 flex flex-wrap gap-2" role="tablist"></div>
+  <div id="cards" class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+</section>
+
+<!-- PIPELINE -->
+<section id="pipeline" class="border-y border-white/[.08] bg-card/40">
+  <div class="max-w-7xl mx-auto px-5 py-20">
+    <p class="mono text-xs text-cyan tracking-widest">// REMOTE WORKFLOW</p>
+    <h2 class="mt-3 text-4xl md:text-5xl font-extrabold max-w-2xl">How our remote pipeline works.</h2>
+    <div id="steps" class="mt-12 grid md:grid-cols-4 gap-4 relative"></div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio" class="max-w-7xl mx-auto px-5 py-20">
+  <p class="mono text-xs text-amber tracking-widest">// PORTFOLIO</p>
+  <h2 class="mt-3 text-4xl md:text-5xl font-extrabold">Selected work.</h2>
+  <div id="pfGrid" class="mt-8 columns-1 sm:columns-2 lg:columns-3 gap-4"></div>
+  <div id="pfEmpty" class="mt-8 card p-10 text-center"><p class="mono text-xs text-cyan tracking-widest">// COMING SOON</p><p class="mt-3 text-zinc-400">New projects are being added. Check back soon or <a href="#contact" class="text-amber hover:text-white">ask us for our latest reel</a>.</p></div>
+</section>
+
+<!-- BRIEF -->
+<section id="brief" class="border-t border-white/[.08] bg-card/40">
+  <div class="max-w-7xl mx-auto px-5 py-20 grid lg:grid-cols-2 gap-10">
+    <div>
+      <p class="mono text-xs text-amber tracking-widest">// PROJECT BRIEF</p>
+      <h2 class="mt-3 text-4xl font-extrabold">Build your brief.</h2>
+      <p class="mt-3 text-zinc-400">Services you add appear below. Set your timeline, footage volume and contact details to generate an instant summary.</p>
+      <div id="chips" class="mt-6 flex flex-wrap gap-2 min-h-[44px]"></div>
+      <div class="mt-6 grid sm:grid-cols-2 gap-4">
+        <label class="text-sm">Timeline
+          <select id="fTime" class="mt-1.5 w-full bg-obs bd rounded-lg px-3 py-2.5"><option>Rush (under 72h)</option><option selected>Standard (1–2 weeks)</option><option>Extended (3–6 weeks)</option><option>Ongoing retainer</option></select></label>
+        <label class="text-sm">Footage volume
+          <select id="fVol" class="mt-1.5 w-full bg-obs bd rounded-lg px-3 py-2.5"><option>Under 1 hour</option><option selected>1–10 hours</option><option>10–50 hours</option><option>50+ hours / multi-day</option></select></label>
+        <label class="text-sm">Name<input id="fName" class="mt-1.5 w-full bg-obs bd rounded-lg px-3 py-2.5" placeholder="Your name"></label>
+        <label class="text-sm">Email<input id="fMail" type="email" class="mt-1.5 w-full bg-obs bd rounded-lg px-3 py-2.5" placeholder="you@company.com"></label>
+      </div>
+      <button onclick="genBrief()" class="mt-6 bg-amber text-obs font-bold px-6 py-3 rounded-lg hover:brightness-110">Generate Summary</button>
+    </div>
+    <div class="card p-6 self-start">
+      <div class="flex items-center justify-between"><h3 class="font-bold text-lg">Brief Summary</h3><span class="mono text-xs text-cyan">LIVE PREVIEW</span></div>
+      <div id="summary" class="mt-4 text-sm text-zinc-400">Add services and generate your summary.</div>
+    </div>
+  </div>
+</section>
+<!-- ABOUT -->
+<section id='about' class='max-w-7xl mx-auto px-5 py-20'>
+  <p class='mono text-xs text-amber tracking-widest'>// WHY CHILLOUT</p>
+  <h2 class='mt-3 text-4xl md:text-5xl font-extrabold max-w-3xl'>One remote studio. Every format. One accountable team.</h2>
+  <div id='aboutBenefits' class='mt-10 grid md:grid-cols-3 gap-4'>
+    <div class='card p-6'><div class='mono text-amber text-2xl'>01</div><h3 class='mt-3 text-xl font-bold'>Full-stack under one roof</h3><p class='mt-2 text-sm text-zinc-400'>From shoot to edit, grade, sound, localization and publishing — no hand-offs between vendors.</p></div>
+    <div class='card p-6'><div class='mono text-amber text-2xl'>02</div><h3 class='mt-3 text-xl font-bold'>Color-accurate remote review</h3><p class='mt-2 text-sm text-zinc-400'>Approve cuts and grades live with timecoded feedback, wherever you are.</p></div>
+    <div class='card p-6'><div class='mono text-amber text-2xl'>03</div><h3 class='mt-3 text-xl font-bold'>Built for every screen</h3><p class='mt-2 text-sm text-zinc-400'>Broadcast, YouTube, Reels and live — mastered from one source in the right spec.</p></div>
+  </div>
+  <div class='mt-4 grid md:grid-cols-3 gap-4'>
+    <div class='card p-6 md:col-span-2'><p class='mono text-xs text-cyan tracking-widest'>THE COMPANY</p><p id='companyCopy' class='mt-3 text-zinc-300'>Chillout Prod is the media and digital production brand of <span class='text-white font-semibold'>Chillout Seyahat ve Eğlence Hizmetleri Limited Şirketi</span>, registered with the Istanbul Chamber of Commerce in January 2022 and headquartered in Kağıthane, Istanbul. Alongside film, video, TV programming and digital content, the company runs public relations, entertainment and art organizations, and travel &amp; tourism projects — so productions can include crew travel, location logistics and events from one partner.</p></div>
+    <div class='card p-6'><p class='mono text-xs text-cyan tracking-widest'>LEADERSHIP</p><ul id='leadership' class='mt-3 space-y-3 text-sm'><li><span class='block font-bold text-white'>Bassem Hachani</span><span class='text-zinc-400'>Chairman of the Board of Managers</span></li><li><span class='block font-bold text-white'>Ines Ouni</span><span class='text-zinc-400'>Managing Director</span></li></ul></div>
+  </div>
+</section>
+
+<!-- CLIENTS + TESTIMONIALS -->
+<section id='clients' class='border-y border-white/[.08] bg-card/40'>
+  <div class='max-w-7xl mx-auto px-5 py-20'>
+    <p class='mono text-xs text-cyan tracking-widest'>// TRUSTED BY <span id='sampleLogos' class='text-zinc-500'>· SAMPLE PLACEHOLDERS — REPLACE WITH REAL CLIENTS</span></p>
+    <div id='clientLogos' class='mt-6 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3'>
+      <div class='bd rounded-lg h-16 grid place-items-center mono text-xs text-zinc-500'>CLIENT LOGO</div><div class='bd rounded-lg h-16 grid place-items-center mono text-xs text-zinc-500'>CLIENT LOGO</div><div class='bd rounded-lg h-16 grid place-items-center mono text-xs text-zinc-500'>CLIENT LOGO</div><div class='bd rounded-lg h-16 grid place-items-center mono text-xs text-zinc-500'>CLIENT LOGO</div><div class='bd rounded-lg h-16 grid place-items-center mono text-xs text-zinc-500'>CLIENT LOGO</div><div class='bd rounded-lg h-16 grid place-items-center mono text-xs text-zinc-500'>CLIENT LOGO</div>
+    </div>
+    <div id='testi' class='mt-10 grid md:grid-cols-3 gap-4'></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id='faq' class='max-w-3xl mx-auto px-5 py-20'>
+  <p class='mono text-xs text-amber tracking-widest'>// FAQ</p>
+  <h2 class='mt-3 text-4xl font-extrabold'>Before you start.</h2>
+  <div id='faqList' class='mt-8 space-y-3'></div>
+</section>
+
+<!-- CONTACT -->
+<section id='contact' class='border-t border-white/[.08] bg-card/40'>
+  <div class='max-w-5xl mx-auto px-5 py-20 grid md:grid-cols-2 gap-10'>
+    <div><p class='mono text-xs text-cyan tracking-widest'>// CONTACT</p><h2 class='mt-3 text-4xl font-extrabold'>Let’s make something.</h2><p class='mt-3 text-zinc-400'>Tell us about your project. Prefer to start with a brief? Add services above and send it straight from the summary.</p>
+    <ul class='mt-6 space-y-3 text-sm'>
+      <li class='flex gap-3'><span class='text-amber'>✉</span><a href='mailto:chillouttravelinfo@gmail.com' class='hover:text-white break-all'>chillouttravelinfo@gmail.com</a></li>
+      <li class='flex gap-3'><span class='text-amber'>☎</span><span><span class='block mono text-[10px] text-zinc-500 tracking-wider'>TÜRKİYE · PHONE / WHATSAPP</span><a href='tel:+905825508279' class='hover:text-white'>+90 582 550 82 79</a> · <a href='https://wa.me/905825508279' target='_blank' rel='noopener' class='text-cyan hover:text-white'>WhatsApp</a></span></li>
+      <li class='flex gap-3'><span class='text-amber'>☎</span><span><span class='block mono text-[10px] text-zinc-500 tracking-wider'>TUNISIA · PHONE / WHATSAPP</span><a href='tel:+21650699075' class='hover:text-white'>+216 50 699 075</a> · <a href='https://wa.me/21650699075' target='_blank' rel='noopener' class='text-cyan hover:text-white'>WhatsApp</a></span></li>
+      <li class='flex gap-3'><span class='text-amber'>☏</span><span><span class='block mono text-[10px] text-zinc-500 tracking-wider'>ISTANBUL OFFICE</span><a href='tel:+902122690296' class='hover:text-white'>+90 212 269 02 96</a></span></li>
+      <li class='flex gap-3'><span class='text-amber'>⌖</span><a href='https://www.google.com/maps/search/?api=1&amp;query=Sultan+Selim+Mah.+Eski+B%C3%BCy%C3%BCkdere+Cad.+No%3A61+K%C3%A2%C4%9F%C4%B1thane+%C4%B0stanbul' target='_blank' rel='noopener' class='hover:text-white'>Sultan Selim Mah. Eski Büyükdere Cad. No: 61 İç Kapı No: 2<br>Kağıthane / İstanbul, Türkiye</a></li>
+    </ul>
+    <div class='mt-6 flex flex-wrap gap-3'><button onclick='mailTo("Project enquiry","")' class='bd px-4 py-2.5 rounded-lg text-sm font-semibold hover:bg-white/5'>✉ Email us</button><button onclick='waTo("Hello Chillout Prod, I’d like to discuss a project.","tr")' class='bd px-4 py-2.5 rounded-lg text-sm font-semibold hover:bg-white/5'>WhatsApp Türkiye</button><button onclick='waTo("Hello Chillout Prod, I’d like to discuss a project.","tn")' class='bd px-4 py-2.5 rounded-lg text-sm font-semibold hover:bg-white/5'>WhatsApp Tunisia</button></div></div>
+    <div class='space-y-3'>
+      <input id='cName' class='w-full bg-obs bd rounded-lg px-3 py-2.5' placeholder='Your name'>
+      <input id='cMail' type='email' class='w-full bg-obs bd rounded-lg px-3 py-2.5' placeholder='Email'>
+      <textarea id='cMsg' rows='4' class='w-full bg-obs bd rounded-lg px-3 py-2.5' placeholder='Tell us about your project'></textarea>
+      <button onclick='sendContact()' class='bg-amber text-obs font-bold px-6 py-3 rounded-lg hover:brightness-110'>Send Message</button>
+      <p id='cNote' class='text-xs text-zinc-500'></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="border-t border-white/[.08]">
+  <div class="max-w-7xl mx-auto px-5 py-14">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-8" id="sitemap"></div>
+    <div class="mt-12 pt-8 border-t border-white/[.08]">
+      <p class="mono text-xs text-cyan tracking-widest">REMOTE TIME-ZONE AVAILABILITY</p>
+      <div id="zones" class="mt-4 flex flex-wrap gap-3"></div>
+    </div>
+    <div class="mt-12 pt-8 border-t border-white/[.08] grid lg:grid-cols-[auto,1fr] gap-8 items-start">
+      <div class="flex items-center gap-3"><img src="/assets/chillout-prod-mark.svg" alt="" width="64" height="64" loading="lazy" class="h-16 w-16"><span class="leading-none font-extrabold tracking-tight"><span class="block text-2xl brand-text">CHILLOUT PROD</span><span class="block mono text-xs font-medium text-zinc-400 tracking-widest mt-1">DIGITAL SOLUTION</span></span><span class="sr-only">Chillout Prod — Digital Solution</span></div>
+      <div>
+        <p class="mono text-xs text-cyan tracking-widest">COMPANY INFORMATION</p>
+        <dl class="mt-4 grid sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-3 text-xs">
+          <div><dt class="text-zinc-500">Trade name</dt><dd class="text-zinc-300">Chillout Seyahat ve Eğlence Hizmetleri Limited Şirketi</dd></div>
+          <div><dt class="text-zinc-500">Registered address</dt><dd class="text-zinc-300">Sultan Selim Mah. Eski Büyükdere Cad. No: 61 İç Kapı No: 2, Kağıthane / İstanbul</dd></div>
+          <div><dt class="text-zinc-500">Phone</dt><dd class="text-zinc-300"><a href="tel:+902122690296" class="hover:text-white">+90 212 269 02 96</a></dd></div>
+          <div><dt class="text-zinc-500">Email</dt><dd class="text-zinc-300"><a href="mailto:chillouttravelinfo@gmail.com" class="hover:text-white break-all">chillouttravelinfo@gmail.com</a></dd></div>
+          <div><dt class="text-zinc-500">Phone / WhatsApp</dt><dd class="text-zinc-300"><a href="tel:+905825508279" class="hover:text-white">+90 582 550 82 79</a> (Türkiye)<br><a href="tel:+21650699075" class="hover:text-white">+216 50 699 075</a> (Tunisia)</dd></div>
+          <div><dt class="text-zinc-500">Tax office / Tax ID (VKN)</dt><dd class="text-zinc-300 mono">Maslak · 2091571206</dd></div>
+          <div><dt class="text-zinc-500">MERSIS No</dt><dd class="text-zinc-300 mono">0209-1571-2060-0001</dd></div>
+          <div><dt class="text-zinc-500">Trade Registry No / ITO Chamber No</dt><dd class="text-zinc-300 mono">351734-5 · 1342347</dd></div>
+        </dl>
+      </div>
+    </div>
+    <p class="mt-10 text-sm text-zinc-500">© <span id="yr"></span> Chillout Prod — a brand of Chillout Seyahat ve Eğlence Hizmetleri Ltd. Şti. Established 2022 in Istanbul. All rights reserved.</p>
+  </div>
+</footer>
+
+<dialog id="videoDialog" aria-labelledby="videoTitle" class="w-[min(92vw,56rem)] max-w-none rounded-2xl bg-card text-white bd p-4 backdrop:bg-black/80">
+  <div class="flex items-center justify-between gap-3 pb-3"><h2 id="videoTitle" class="font-bold"></h2><form method="dialog"><button class="bd px-3 py-1.5 rounded-lg" autofocus>Close</button></form></div>
+  <div id="videoPlayer" class="aspect-video bg-black"></div>
+</dialog>
+<script type="module">
+import { C, SM, ST, copyGroups, logoSlots, testimonials, faq, videoSource, imageUrl } from "/assets/catalog.mjs";
+let published={copy:{},media:{}};
+const copy=(key,fallback)=>published.copy?.[key]??fallback;
+const media=(key,field,fallback)=>published.media?.[key]?.[field]??fallback;
+const serviceCatalog=()=>C.flatMap(category=>category.s.map(([id,title,description,icon,deliverables,turnaround,tag])=>{
+  const slot='service-'+id;
+  return {id,t:media(slot,'title',title),d:media(slot,'description',description),ic:icon,
+    del:deliverables.map((text,index)=>media(slot,'deliverable-'+index,text)),
+    tat:media(slot,'turnaround',turnaround),tag:media(slot,'format',tag),cat:category.id,catN:category.n};
+}));
+let ALL=serviceCatalog();
+const _c={};
+const bars=(n,f)=>[...Array(n)].map((_,k)=>{const h=f(k);return `<rect x='${100+k*(600/n)}' y='${225-h}' width='${600/n*.6}' height='${2*h}' rx='4'/>`}).join('');
+const M=id=>({
+edit:`<g fill='#fff' fill-opacity='.8'><rect x='90' y='140' width='180' height='34' rx='4'/><rect x='280' y='140' width='120' height='34' rx='4' fill-opacity='.5'/><rect x='410' y='140' width='260' height='34' rx='4'/><rect x='130' y='190' width='220' height='34' rx='4' fill-opacity='.5'/><rect x='360' y='190' width='150' height='34' rx='4'/><rect x='90' y='240' width='580' height='24' rx='4' fill-opacity='.35'/></g><path d='M330 110V290' stroke='#FF7A1F' stroke-width='4'/><path d='M318 100h24l-12 16z' fill='#FF7A1F'/>`,
+grade:`<g fill='none' stroke='#fff' stroke-width='3'><circle cx='230' cy='215' r='70'/><circle cx='400' cy='215' r='70'/><circle cx='570' cy='215' r='70'/></g><circle cx='248' cy='195' r='10' fill='#FF7A1F'/><circle cx='382' cy='235' r='10' fill='#2FD2FF'/><circle cx='570' cy='215' r='10' fill='#fff'/><path d='M150 340h500' stroke='#fff' stroke-width='6' stroke-opacity='.5'/>`,
+motion:`<g fill='none' stroke='#fff' stroke-width='3'><path d='M300 150l100-40 100 40v110l-100 40-100-40z'/><path d='M300 150l100 40 100-40M400 190v110'/></g><path d='M130 340Q250 250 330 320' stroke='#FF7A1F' stroke-width='4' fill='none'/><circle cx='130' cy='340' r='7' fill='#FF7A1F'/><path d='M620 120l12 30 30 12-30 12-12 30-12-30-30-12 30-12z' fill='#fff'/>`,
+sound:`<g fill='#fff' fill-opacity='.85'>${bars(40,k=>12+Math.abs(Math.sin(k*.6))*80)}</g><path d='M90 225h620' stroke='#FF7A1F' stroke-width='2'/>`,
+sub:`<rect x='170' y='270' width='460' height='50' rx='8' fill='#000' fill-opacity='.7'/><text x='400' y='303' text-anchor='middle' fill='#fff' font-family='sans-serif' font-size='24'>Hello world · Bonjour · مرحبا</text><rect x='250' y='335' width='300' height='36' rx='8' fill='#000' fill-opacity='.55'/><text x='400' y='360' text-anchor='middle' fill='#FF7A1F' font-family='monospace' font-size='16'>EN · FR · AR · TR · ES</text>`,
+remote:`<g fill='none' stroke='#fff' stroke-width='3'><circle cx='400' cy='215' r='100'/><ellipse cx='400' cy='215' rx='42' ry='100'/><path d='M300 215h200M315 165h170M315 265h170'/></g><circle cx='330' cy='160' r='8' fill='#2FD2FF'/><circle cx='480' cy='270' r='8' fill='#2FD2FF'/><circle cx='520' cy='170' r='8' fill='#2FD2FF'/><path d='M330 160L480 270M330 160L520 170' stroke='#2FD2FF' stroke-width='2' stroke-dasharray='6 6'/>`,
+brand:`<path d='M330 70L250 330h300L470 70z' fill='#fff' fill-opacity='.12'/><rect x='350' y='150' width='100' height='160' rx='14' fill='#fff' fill-opacity='.9'/><rect x='380' y='112' width='40' height='40' fill='#FF7A1F'/><rect x='365' y='215' width='70' height='44' rx='4' fill='#09090B' fill-opacity='.45'/>`,
+podcast:`<g fill='#fff' fill-opacity='.9'><rect x='235' y='120' width='50' height='95' rx='25'/><rect x='515' y='120' width='50' height='95' rx='25'/></g><g stroke='#fff' stroke-width='4' fill='none'><path d='M220 195q40 65 80 0M500 195q40 65 80 0M260 255v55M540 255v55M235 310h50M515 310h50'/></g><rect x='350' y='170' width='100' height='40' rx='8' fill='#E6358F'/><text x='400' y='198' text-anchor='middle' fill='#fff' font-family='monospace' font-weight='700' font-size='20'>● LIVE</text>`,
+doc:`<rect x='300' y='140' width='150' height='90' rx='10' fill='#fff' fill-opacity='.9'/><path d='M450 165l55-28v96l-55-28z' fill='#fff' fill-opacity='.9'/><path d='M375 230l-55 125M375 230l55 125M375 230v125' stroke='#fff' stroke-width='5'/><circle cx='325' cy='160' r='7' fill='#E6358F'/>`,
+ai:`<path d='M400 110l24 72 72 24-72 24-24 72-24-72-72-24 72-24z' fill='#fff' fill-opacity='.92'/><g fill='#2FD2FF'><circle cx='220' cy='150' r='10'/><circle cx='235' cy='295' r='10'/><circle cx='580' cy='155' r='10'/><circle cx='565' cy='295' r='10'/></g><path d='M220 150L400 206L235 295M580 155L400 206L565 295' stroke='#2FD2FF' stroke-width='2' fill='none'/>`,
+short:`<rect x='325' y='55' width='150' height='310' rx='24' fill='#000' fill-opacity='.6' stroke='#fff' stroke-width='4'/><path d='M382 170l44 28-44 28z' fill='#fff'/><rect x='345' y='320' width='110' height='8' rx='4' fill='#FF7A1F'/><g fill='#fff'><circle cx='505' cy='220' r='9'/><circle cx='505' cy='255' r='9'/><circle cx='505' cy='290' r='9'/></g>`,
+yt:`<rect x='180' y='95' width='440' height='250' rx='16' fill='#000' fill-opacity='.55' stroke='#fff' stroke-width='3'/><rect x='330' y='165' width='140' height='98' rx='24' fill='#E6358F'/><path d='M384 192l38 22-38 22z' fill='#fff'/><rect x='205' y='310' width='390' height='7' rx='3' fill='#fff' fill-opacity='.3'/><rect x='205' y='310' width='230' height='7' rx='3' fill='#E6358F'/>`,
+social:`<g fill='#fff' fill-opacity='.75'>${[...Array(21)].map((_,k)=>`<rect x='${130+(k%7)*38}' y='${130+Math.floor(k/7)*38}' width='30' height='30' rx='5' fill-opacity='${k%4?.35:.9}'/>`).join('')}${[70,110,90,150,190].map((h,k)=>`<rect x='${480+k*38}' y='${330-h}' width='28' height='${h}' rx='4'/>`).join('')}</g><path d='M480 260L560 220L600 240L670 160' stroke='#FF7A1F' stroke-width='4' fill='none'/>`,
+brandid:`<g fill='#fff' fill-opacity='.92'><circle cx='270' cy='215' r='58'/><rect x='370' y='157' width='116' height='116' rx='16' fill='#FF7A1F'/><path d='M545 273L600 157L655 273z'/></g><path d='M200 340h400' stroke='#fff' stroke-width='4' stroke-opacity='.5'/>`,
+live:`<rect x='170' y='115' width='120' height='46' rx='8' fill='#E6358F'/><text x='230' y='147' text-anchor='middle' fill='#fff' font-family='monospace' font-weight='700' font-size='24'>● LIVE</text><g fill='none' stroke='#fff' stroke-width='4'><path d='M360 300a60 60 0 0 1 80 0M325 270a110 110 0 0 1 150 0M290 240a160 160 0 0 1 220 0'/></g><circle cx='400' cy='330' r='10' fill='#fff'/>`
+})[id]||'';
+function art(i){const h=(i*53+15)%360,k=ALL[i].cat;let s=i*9301+49297;const r=()=>(s=(s*9301+49297)%233280)/233280;let L='';for(let n=0;n<3;n++){const y=250+n*55;let p=`M0 450 L0 ${y}`;for(let x=0;x<=800;x+=80)p+=` L${x} ${y-r()*(70-n*15)}`;L+=`<path d="${p} L800 450Z" fill="hsl(${h+n*12},35%,${14-n*4}%)"/>`}
+const ex=k==='post'?[0,1,2,3,4,5].map(n=>`<rect x="700" y="${50+n*24}" width="64" height="18" fill="hsl(${h+n*40},80%,55%)"/>`).join(''):k==='prod'?'<path d="M30 80V50h50M770 80V50h-50M30 370v30h50M770 370v30h-50" stroke="#fff" stroke-opacity=".6" stroke-width="3" fill="none"/>':'<path d="M375 150l70 45-70 45z" fill="#fff" fill-opacity=".85"/>';
+return 'data:image/svg+xml;utf8,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="hsl(${h},60%,10%)"/><stop offset=".6" stop-color="hsl(${h+25},80%,40%)"/><stop offset="1" stop-color="hsl(${h+40},90%,60%)"/></linearGradient><radialGradient id="s"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient><filter id="f"><feTurbulence baseFrequency=".9" numOctaves="2"/><feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .08 0"/></filter></defs><rect width="800" height="450" fill="url(#g)"/><circle cx="${120+r()*560}" cy="${200+r()*60}" r="${60+r()*40}" fill="url(#s)"/>${L}${M(ALL[i].id)}<rect width="800" height="450" filter="url(#f)"/><rect width="800" height="34" opacity=".55"/><rect y="416" width="800" height="34" opacity=".55"/><text x="16" y="438" fill="#fff" fill-opacity=".7" font-family="monospace" font-size="14">${esc(ALL[i].tag.toUpperCase())}</text></svg>`)}
+const IMG=id=>imageUrl(media('service-'+id,'image'))||(_c[id]??=art(ALL.findIndex(item=>item.id===id)));
+function pv(el,id){const p=el.closest('.mega');const i=p&&p.querySelector('[data-prev]');if(i)i.src=IMG(id)}
+const brief=new Set();let tab='all';
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+
+function go(id){const el=$(id);if(el)el.scrollIntoView({behavior:'smooth'});closeMob()}
+function goTop(e){e&&e.preventDefault();window.scrollTo({top:0,behavior:'smooth'});closeMob()}
+function closeMob(){$('mobNav').classList.add('hidden');$('burger').setAttribute('aria-expanded','false')}
+
+/* NAV */
+const link='px-2 py-2 rounded-lg whitespace-nowrap text-zinc-300 hover:text-white hover:bg-white/5';
+function megaItems(c){return c.s.map(s=>{const a=ALL.find(x=>x.id===s[0]);return `<button onclick="goService('${a.id}')" onmouseenter="pv(this,'${a.id}')" class="flex gap-3 text-left p-3 rounded-lg hover:bg-white/5"><img data-id="${a.id}" src="${IMG(a.id)}" alt="" class="mt w-24 h-16 shrink-0 rounded-md object-cover bd"><span><span class="block font-semibold text-white text-sm">${esc(a.t)}</span><span class="block text-xs text-zinc-400 mt-0.5">${esc(a.d)}</span></span></button>`}).join('')}
+/* SERVICES MEGA-MENU (web & print design) */
+const w=(n=3)=>`fill='none' stroke='#fff' stroke-width='${n}' stroke-linecap='round' stroke-linejoin='round'`;
+const MG={
+uiux:`<rect x='22' y='20' width='116' height='80' rx='8' ${w()} stroke-opacity='.9'/><path d='M22 34h116' ${w()} stroke-opacity='.5'/><rect x='32' y='44' width='42' height='46' rx='4' fill='#fff' fill-opacity='.85'/><rect x='82' y='44' width='46' height='10' rx='3' fill='#fff' fill-opacity='.5'/><rect x='82' y='60' width='34' height='10' rx='3' fill='#fff' fill-opacity='.3'/><rect x='82' y='76' width='22' height='14' rx='4' fill='#FF7A1F'/><path d='M110 80l18 8-8 3-3 8z' fill='#fff' stroke='#09090B' stroke-width='2'/>`,
+website:`<rect x='16' y='22' width='96' height='64' rx='6' ${w()}/><rect x='24' y='30' width='80' height='14' rx='3' fill='#fff' fill-opacity='.85'/><rect x='24' y='50' width='38' height='28' rx='3' fill='#fff' fill-opacity='.35'/><rect x='66' y='50' width='38' height='28' rx='3' fill='#fff' fill-opacity='.35'/><path d='M50 98h28M64 86v12' ${w()}/><rect x='104' y='42' width='40' height='64' rx='8' fill='#09090B' fill-opacity='.55' stroke='#fff' stroke-width='3'/><rect x='111' y='52' width='26' height='10' rx='2' fill='#2FD2FF'/><rect x='111' y='66' width='26' height='22' rx='2' fill='#fff' fill-opacity='.4'/>`,
+ecom:`<path d='M34 40h76l-8 54H42z' fill='#fff' fill-opacity='.9'/><path d='M54 40v-6a18 18 0 0 1 36 0v6' ${w()}/><rect x='92' y='60' width='50' height='32' rx='6' fill='#09090B' fill-opacity='.7' stroke='#FF7A1F' stroke-width='3'/><path d='M92 70h50' stroke='#FF7A1F' stroke-width='5'/><rect x='99' y='80' width='16' height='5' rx='2' fill='#fff' fill-opacity='.8'/>`,
+cms:`<path d='M52 38L28 60l24 22M108 38l24 22-24 22M90 30L70 90' ${w(5)}/><rect x='36' y='96' width='88' height='6' rx='3' fill='#FF7A1F'/>`,
+speed:`<path d='M30 86a50 50 0 0 1 100 0' ${w(8)} stroke-opacity='.35'/><path d='M30 86a50 50 0 0 1 82-38' fill='none' stroke='#2FD2FF' stroke-width='8' stroke-linecap='round'/><path d='M80 86l26-30' ${w(5)}/><circle cx='80' cy='86' r='7' fill='#FF7A1F'/><text x='80' y='110' text-anchor='middle' fill='#fff' font-family='monospace' font-weight='700' font-size='14'>98</text>`,
+stationery:`<rect x='58' y='14' width='64' height='88' rx='4' fill='#fff' fill-opacity='.9' transform='rotate(6 90 58)'/><rect x='70' y='28' width='20' height='6' rx='2' fill='#E6358F' transform='rotate(6 90 58)'/><g fill='#09090B' fill-opacity='.25' transform='rotate(6 90 58)'><rect x='70' y='44' width='40' height='3'/><rect x='70' y='52' width='34' height='3'/><rect x='70' y='60' width='38' height='3'/></g><rect x='22' y='56' width='66' height='40' rx='5' fill='#09090B' fill-opacity='.85' stroke='#fff' stroke-width='2' transform='rotate(-8 55 76)'/><circle cx='38' cy='72' r='7' fill='#FF7A1F' transform='rotate(-8 55 76)'/><rect x='50' y='68' width='28' height='4' rx='2' fill='#fff' transform='rotate(-8 55 76)'/><rect x='50' y='77' width='18' height='3' rx='1.5' fill='#fff' fill-opacity='.5' transform='rotate(-8 55 76)'/>`,
+brochure:`<path d='M24 26l38 8v66l-38-8z' fill='#fff' fill-opacity='.65'/><path d='M62 34l38-8v66l-38 8z' fill='#fff' fill-opacity='.95'/><path d='M100 26l38 8v66l-38-8z' fill='#fff' fill-opacity='.75'/><rect x='70' y='42' width='22' height='18' rx='2' fill='#E6358F'/><g fill='#09090B' fill-opacity='.3'><rect x='70' y='66' width='22' height='3'/><rect x='70' y='73' width='16' height='3'/></g><circle cx='120' cy='56' r='9' fill='#FF7A1F'/>`,
+signage:`<rect x='56' y='12' width='48' height='86' rx='3' fill='#fff' fill-opacity='.92'/><rect x='62' y='20' width='36' height='28' rx='2' fill='#E6358F'/><g fill='#09090B' fill-opacity='.35'><rect x='62' y='56' width='36' height='5'/><rect x='62' y='66' width='26' height='4'/></g><rect x='62' y='80' width='20' height='8' rx='2' fill='#FF7A1F'/><rect x='48' y='98' width='64' height='10' rx='3' fill='#fff' fill-opacity='.55'/><path d='M80 98V12' stroke='#09090B' stroke-opacity='.15'/>`,
+catalog:`<path d='M80 30c-14-8-32-10-52-8v72c20-2 38 0 52 8z' fill='#fff' fill-opacity='.9'/><path d='M80 30c14-8 32-10 52-8v72c-20-2-38 0-52 8z' fill='#fff' fill-opacity='.72'/><rect x='38' y='34' width='32' height='22' rx='2' fill='#E6358F'/><g fill='#09090B' fill-opacity='.3'><rect x='38' y='62' width='32' height='3'/><rect x='38' y='70' width='26' height='3'/><rect x='90' y='34' width='32' height='3'/><rect x='90' y='42' width='28' height='3'/><rect x='90' y='50' width='32' height='3'/></g><rect x='90' y='62' width='32' height='20' rx='2' fill='#FF7A1F'/>`,
+packaging:`<path d='M42 44l38-18 38 18-38 18z' fill='#fff'/><path d='M42 44v40l38 18V62z' fill='#fff' fill-opacity='.7'/><path d='M118 44v40l-38 18V62z' fill='#fff' fill-opacity='.45'/><rect x='52' y='68' width='18' height='12' rx='2' fill='#E6358F' transform='skewY(25) translate(0 -26)'/><g><circle cx='30' cy='104' r='6' fill='#00AEEF'/><circle cx='46' cy='104' r='6' fill='#EC008C'/><circle cx='62' cy='104' r='6' fill='#FFF200'/><circle cx='78' cy='104' r='6' fill='#111' stroke='#fff' stroke-width='1.5'/></g>`
+};
+const SMART={};
+function menuArt(id,col){return SMART[id]??=('data:image/svg+xml;utf8,'+encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 120'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'>${col==='web'?"<stop offset='0' stop-color='#0B2A5C'/><stop offset='.55' stop-color='#2F5BFF'/><stop offset='1' stop-color='#2FD2FF'/>":"<stop offset='0' stop-color='#3A0F3A'/><stop offset='.55' stop-color='#E6358F'/><stop offset='1' stop-color='#FF7A1F'/>"}</linearGradient></defs><rect width='160' height='120' fill='url(#g)'/><circle cx='130' cy='18' r='46' fill='#fff' fill-opacity='.08'/>${MG[id]||''}</svg>`))}
+const designServices=()=>SM.map((c,ci)=>({...c,no:String(ci+1).padStart(2,'0'),s:c.s.map(([id,title,description])=>({id,col:c.id,colN:c.n,
+  t:media('menu-'+id,'title',title),d:media('menu-'+id,'description',description),img:imageUrl(media('menu-'+id,'image'))||menuArt(id,c.id)}))}));
+function dpv(el){const p=el.closest('.mega');const i=p&&p.querySelector('[data-prev]');if(i)i.src=el.dataset.img}
+function designItem(s){return `<a href="#contact" data-design="${s.id}" data-img="${esc(s.img)}" onmouseenter="dpv(this)" onfocus="dpv(this)" class="svc-link flex gap-3 text-left p-3 rounded-lg hover:bg-white/5"><img src="${s.img}" alt="" loading="lazy" class="mt w-24 h-16 shrink-0 rounded-md object-cover bd"><span><span class="block font-semibold text-white text-sm">${esc(s.t)}</span><span class="block text-xs text-zinc-400 mt-0.5">${esc(s.d)}</span></span></a>`}
+function designMega(){return designServices().map((c,i)=>`<div class="nav-item relative h-full flex items-center"><button type="button" class="nav-trigger ${link} inline-flex items-center gap-1 whitespace-nowrap" aria-haspopup="true" aria-expanded="false" aria-controls="svcMenu${i}">${esc(c.n)}<span class="chev text-[10px]">▾</span></button><div id="svcMenu${i}" class="mega absolute top-full left-0 pt-2 w-[620px]"><div class="card p-3 grid grid-cols-2 gap-1 shadow-2xl shadow-black/60"><div class="col-span-2 relative h-32 rounded-lg overflow-hidden mb-1"><img data-prev src="${c.s[0]?.img||''}" alt="" class="w-full h-full object-cover"><div class="absolute inset-0 bg-gradient-to-r from-obs/80 to-transparent"></div><span class="absolute left-4 bottom-3 font-extrabold text-lg">${esc(c.n)}</span></div>${c.s.map(designItem).join('')}</div></div></div>`).join('')}
+function designMobile(){return designServices().map(c=>`<div class="border-t border-white/[.08]"><button class="acc-btn w-full flex justify-between py-3 font-semibold" aria-expanded="false">${esc(c.n)}<span class="chev">▾</span></button><div class="acc pb-2">${c.s.map(designItem).join('')}</div></div>`).join('')}
+function pickDesign(id){const s=designServices().flatMap(c=>c.s).find(x=>x.id===id);const msg=$('cMsg');
+  if(s&&(!msg.value.trim()||msg.dataset.auto===msg.value)){msg.value=`Hello Chillout Prod, I'd like to discuss ${s.t} (${s.colN}).`;msg.dataset.auto=msg.value}
+  closeMenus();closeMob();$('contact').scrollIntoView({behavior:'smooth'});setTimeout(()=>$(($('cName').value?'cMsg':'cName')).focus({preventScroll:true}),500)}
+function closeMenus(){document.querySelectorAll('#deskNav .nav-item').forEach(n=>{n.classList.add('shut');n.querySelector('.nav-trigger')?.setAttribute('aria-expanded','false')});document.activeElement?.closest?.('#deskNav')&&document.activeElement.blur()}
+document.addEventListener('click',e=>{const a=e.target.closest('[data-design]');if(!a)return;e.preventDefault();pickDesign(a.dataset.design)});
+document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;const item=document.activeElement?.closest?.('#deskNav .nav-item');if(item){const b=item.querySelector('.nav-trigger');b?.focus();item.classList.remove('open');item.classList.add('shut');b?.setAttribute('aria-expanded','false')}});
+function wireDeskNav(){document.querySelectorAll('#deskNav .nav-item').forEach(n=>{const b=n.querySelector('button');b.classList.add('nav-trigger');if(!b.hasAttribute('aria-expanded'))b.setAttribute('aria-expanded','false');
+  const sync=()=>b.setAttribute('aria-expanded',String(!n.classList.contains('shut')&&(n.matches(':hover')||n.matches(':focus-within')||n.classList.contains('open'))));
+  b.addEventListener('click',()=>{const open=!n.classList.contains('open')||n.classList.contains('shut');n.classList.remove('shut');n.classList.toggle('open',open);if(!open)n.classList.add('shut');sync()});
+  n.addEventListener('mouseenter',()=>{n.classList.remove('shut');sync()});n.addEventListener('mouseleave',()=>{n.classList.remove('open');sync()});
+  n.addEventListener('focusin',e=>{if(e.target!==b)n.classList.remove('shut');sync()});n.addEventListener('focusout',e=>{if(!n.contains(e.relatedTarget)){n.classList.remove('open');setTimeout(sync)}})})}
+function renderNavigation(){
+$('deskNav').innerHTML=designMega()+C.map(c=>`<div class="nav-item relative h-full flex items-center"><button class="${link} inline-flex items-center gap-1" aria-haspopup="true">${c.n}<span class="chev text-[10px]">▾</span></button><div class="mega absolute left-1/2 -translate-x-1/2 top-full pt-2 w-[620px]"><div class="card p-3 grid grid-cols-2 gap-1 shadow-2xl shadow-black/60"><div class="col-span-2 relative h-32 rounded-lg overflow-hidden mb-1"><img data-prev src="${IMG(c.s[0][0])}" alt="" class="w-full h-full object-cover"><div class="absolute inset-0 bg-gradient-to-r from-obs/80 to-transparent"></div><span class="absolute left-4 bottom-3 font-extrabold text-lg">${c.n}</span></div>${megaItems(c)}</div></div></div>`).join('')+`<button onclick="go('pipeline')" class="${link}">Workflow</button><button onclick="go('portfolio')" class="${link}">Portfolio</button>`;
+$('mobNav').innerHTML=`<a href="#top" onclick="goTop(event)" class="block py-3 font-semibold">Home</a>`+designMobile()+C.map(c=>`<div class="border-t border-white/[.08]"><button class="acc-btn w-full flex justify-between py-3 font-semibold" aria-expanded="false">${c.n}<span class="chev">▾</span></button><div class="acc pb-2">${megaItems(c)}</div></div>`).join('')+`<button onclick="go('pipeline')" class="block w-full text-left py-3 border-t border-white/[.08] font-semibold">Remote Workflow</button><button onclick="go('portfolio')" class="block w-full text-left py-3 border-t border-white/[.08] font-semibold">Portfolio</button><button onclick="go('brief')" class="mt-2 w-full bg-amber text-obs font-bold py-3 rounded-lg">Start a Project</button>`;
+document.querySelectorAll('.acc-btn').forEach(b=>b.addEventListener('click',()=>{const o=b.classList.toggle('open');b.parentElement.classList.toggle('open',o);b.setAttribute('aria-expanded',o)}));
+// fix accordion: toggle 'open' on the button, which precedes .acc
+document.querySelectorAll('.acc-btn').forEach(b=>b.addEventListener('click',()=>b.nextElementSibling.style.display=b.classList.contains('open')?'block':'none'));
+wireDeskNav();
+}
+$('burger').addEventListener('click',()=>{const h=$('mobNav').classList.toggle('hidden');$('burger').setAttribute('aria-expanded',!h)});
+
+/* SERVICES */
+function renderTabs(){$('tabs').innerHTML=[{id:'all',n:'All Services'},...C].map(c=>`<button role="tab" aria-selected="${tab===c.id}" onclick="setTab('${c.id}')" class="bd px-4 py-2 rounded-full text-sm font-semibold ${tab===c.id?'tab-on':'hover:bg-white/5'}">${c.n}</button>`).join('')}
+function renderCards(){const list=ALL.filter(s=>tab==='all'||s.cat===tab);$('cards').innerHTML=list.map(s=>{const on=brief.has(s.id);return `<article id="svc-${s.id}" class="card p-6 flex flex-col"><div class="relative -mx-6 -mt-6 aspect-video overflow-hidden rounded-t-[14px]"><img data-id="${s.id}" src="${IMG(s.id)}" alt="${esc(s.t)}" loading="lazy" class="zoom w-full h-full object-cover"><span class="mono absolute top-3 right-3 text-[10px] text-cyan bg-obs/70 rounded px-2 py-1">${esc(s.tag)}</span></div><p class="mono text-[10px] text-zinc-500 mt-4 uppercase tracking-wider">${s.catN}</p><h3 class="mt-1 text-xl font-bold">${esc(s.t)}</h3><p class="mt-2 text-sm text-zinc-400">${esc(s.d)}</p><ul class="mt-4 space-y-1.5 text-sm text-zinc-300">${s.del.map(d=>`<li class="flex gap-2"><span class="text-amber">→</span>${esc(d)}</li>`).join('')}</ul><div class="mt-auto pt-5 flex items-center justify-between"><span class="mono text-xs text-zinc-400">⏱ ${esc(s.tat)}</span><button onclick="toggle('${s.id}')" aria-pressed="${on}" class="text-sm font-bold px-3.5 py-2 rounded-lg ${on?'bg-amber text-obs':'bd hover:bg-white/5'}">${on?'✓ Added':'+ Add to Brief'}</button></div></article>`}).join('')}
+function setTab(t){tab=t;renderTabs();renderCards()}
+function goService(id){const s=ALL.find(x=>x.id===id);setTab(s.cat);closeMob();document.activeElement&&document.activeElement.blur();$('services').scrollIntoView({behavior:'smooth'});setTimeout(()=>{const el=$('svc-'+id);if(!el)return;el.scrollIntoView({behavior:'smooth',block:'center'});el.classList.add('hl');setTimeout(()=>el.classList.remove('hl'),2400)},450)}
+function toggle(id){brief.has(id)?brief.delete(id):brief.add(id);renderCards();renderChips();rAdd()}
+/* REEL */
+let ri=0,rp=!matchMedia('(prefers-reduced-motion:reduce)').matches,rt=0,tc=0,rh=false;const RD=6000;
+function rAdd(){$('rAdd').textContent=brief.has(ALL[ri].id)?'✓ Added':'+ Add to Brief'}
+function showReel(i,fade){ri=(i+ALL.length)%ALL.length;rt=0;const s=ALL[ri],im=$('rImg');im.style.opacity=0;setTimeout(()=>{im.src=IMG(s.id);im.classList.remove('kb');void im.offsetWidth;im.classList.add('kb');im.style.opacity=1},fade?250:0);$('rCat').textContent=s.catN;$('rTitle').textContent=s.t;$('rDesc').textContent=s.d;$('rTag').textContent=s.tag+' · '+s.tat;$('reelVideo').hidden=!videoSource(media('service-'+s.id,'video'));rAdd();const st=$('strip');[...st.children].forEach((b,k)=>b.className='shrink-0 w-36 aspect-video rounded-lg overflow-hidden relative transition '+(k===ri?'ring-2 ring-amber':'opacity-60 hover:opacity-100'));const a=st.children[ri];if(a)st.scrollTo({left:a.offsetLeft-st.clientWidth/2+a.clientWidth/2,behavior:'smooth'})}
+function renderReelStrip(){$('strip').innerHTML=ALL.map((s,k)=>`<button onclick="showReel(${k},true)" aria-label="${esc(s.t)}"><img data-id="${s.id}" src="${IMG(s.id)}" alt="" class="w-full h-full object-cover"><span class="mono absolute bottom-1 left-1 text-[9px] bg-obs/70 px-1 rounded">${String(k+1).padStart(2,'0')}</span></button>`).join('');$('rPlay').textContent=rp?'❚❚':'▶';showReel(ri)}
+function initReel(){renderReelStrip();const g=$('stage');g.onmouseenter=()=>rh=true;g.onmouseleave=()=>rh=false;
+setInterval(()=>{if(!rp||rh||$('videoDialog').open||$('stage').contains(document.activeElement))return;rt+=100;tc+=100;const f=Math.floor(tc%1000/1000*24),p=n=>String(n).padStart(2,'0'),t=Math.floor(tc/1000);$('rTc').textContent=`${p(Math.floor(t/3600))}:${p(Math.floor(t/60)%60)}:${p(t%60)}:${p(f)}`;$('rBar').style.width=(rt/RD*100)+'%';if(rt>=RD)showReel(ri+1,true)},100)}
+
+/* PIPELINE */
+function renderSteps(){$('steps').innerHTML=ST.map((s,i)=>`<div class="card p-6 relative"><div class="mono text-4xl font-medium text-amber/80">${s[0]}</div><h3 class="mt-4 text-xl font-bold">${esc(copy('step-title-'+i,s[1]))}</h3><p class="mt-2 text-sm text-zinc-400">${esc(copy('step-description-'+i,s[2]))}</p><p class="mono mt-4 text-[11px] text-cyan">${esc(copy('step-detail-'+i,s[3]))}</p>${i<3?'<span class="hidden md:block absolute -right-3 top-1/2 text-amber z-10">→</span>':''}</div>`).join('');}
+
+/* PORTFOLIO — projects are added in the Content Studio */
+const pfItems=()=>Array.isArray(published.portfolio)?published.portfolio:[];
+function pfThumb(p,vertical){return imageUrl(p.image)||('data:image/svg+xml;utf8,'+encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 ${vertical?'90 160':'160 90'}'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0B2A5C'/><stop offset='.55' stop-color='#7B3FE4'/><stop offset='1' stop-color='#FF7A1F'/></linearGradient></defs><rect width='100%' height='100%' fill='url(#g)'/></svg>`))}
+function renderPf(){const items=pfItems();$('pfEmpty').hidden=items.length>0;$('pfGrid').hidden=!items.length;
+$('pfGrid').innerHTML=items.map(p=>{
+  const vertical=p.format==='vertical',playable=videoSource(p.video);
+  return `<article class="card overflow-hidden group mb-4 break-inside-avoid"><div class="${vertical?'aspect-[9/16]':'aspect-video'} relative grid place-items-center overflow-hidden"><img src="${esc(pfThumb(p,vertical))}" alt="" loading="lazy" class="zoom absolute inset-0 w-full h-full object-cover">${playable?`<button class="absolute inset-0 w-full grid place-items-center" data-play="${esc(p.id)}" aria-label="Play ${esc(p.title)}"><span class="w-12 h-12 rounded-full bg-obs/80 bd grid place-items-center group-hover:bg-amber group-hover:text-obs transition">▶</span></button>`:''}<span class="pointer-events-none mono absolute bottom-3 left-3 text-[10px] bg-obs/70 rounded px-2 py-1">${vertical?'9:16 · Vertical':'16:9 · Horizontal'}</span></div><div class="p-4"><h3 class="font-bold">${esc(p.title)}</h3>${p.description?`<p class="mt-1.5 text-sm text-zinc-400">${esc(p.description)}</p>`:''}</div></article>`;
+}).join('')}
+
+/* BRIEF */
+function renderChips(){$('navCount').textContent=brief.size;$('chips').innerHTML=brief.size?[...brief].map(id=>{const s=ALL.find(x=>x.id===id);return `<button onclick="toggle('${id}')" class="bd bg-obs rounded-full pl-3 pr-2 py-1.5 text-sm flex items-center gap-2">${esc(s.t)}<span class="text-zinc-500">✕</span></button>`}).join(''):'<p class="text-sm text-zinc-500">No services added yet — use “+ Add to Brief” in the Services section.</p>'}
+function genBrief(){const items=[...brief].map(id=>ALL.find(x=>x.id===id));if(!items.length){$('summary').innerHTML='<p class="text-amber">Add at least one service to generate a summary.</p>';go('services');return}
+const by=C.map(c=>({n:c.n,l:items.filter(i=>i.cat===c.id)})).filter(g=>g.l.length);
+const txt=`CHILLOUT PROD — PROJECT BRIEF\nName: ${$('fName').value||'—'} | Email: ${$('fMail').value||'—'}\nTimeline: ${$('fTime').value} | Footage: ${$('fVol').value}\n\n`+by.map(g=>g.n+':\n'+g.l.map(i=>' • '+i.t+' ('+i.tat+')').join('\n')).join('\n\n');
+$('summary').innerHTML=`<dl class="grid grid-cols-2 gap-3 mono text-xs"><div class="bd rounded-lg p-3"><dt class="text-zinc-500">SERVICES</dt><dd class="text-amber text-lg">${items.length}</dd></div><div class="bd rounded-lg p-3"><dt class="text-zinc-500">PILLARS</dt><dd class="text-amber text-lg">${by.length}/3</dd></div><div class="bd rounded-lg p-3"><dt class="text-zinc-500">TIMELINE</dt><dd class="text-white">${esc($('fTime').value)}</dd></div><div class="bd rounded-lg p-3"><dt class="text-zinc-500">FOOTAGE</dt><dd class="text-white">${esc($('fVol').value)}</dd></div></dl>`+by.map(g=>`<p class="mt-5 mono text-[10px] text-cyan uppercase tracking-wider">${g.n}</p><ul class="mt-2 space-y-1 text-zinc-300">${g.l.map(i=>`<li class="flex justify-between gap-3"><span>${esc(i.t)}</span><span class="mono text-xs text-zinc-500">${esc(i.tat)}</span></li>`).join('')}</ul>`).join('')+`<p class="mt-5 text-zinc-400">Contact: <span class="text-white">${esc($('fName').value||'—')}</span> · ${esc($('fMail').value||'—')}</p><div class="mt-4 flex flex-wrap gap-2"><button onclick="sendBrief()" class="bg-amber text-obs font-bold text-sm px-4 py-2 rounded-lg">✉ Send by Email</button><button onclick="sendBrief('tr')" class="bd text-sm font-bold px-4 py-2 rounded-lg">WhatsApp Türkiye</button><button onclick="sendBrief('tn')" class="bd text-sm font-bold px-4 py-2 rounded-lg">WhatsApp Tunisia</button><button id="cp" class="bd text-sm font-bold px-4 py-2 rounded-lg">Copy Brief</button></div>`;
+BT=txt;$('cp').onclick=async()=>{try{await navigator.clipboard.writeText(txt);$('cp').textContent='Copied ✓'}catch(e){$('cp').textContent='Copy not available'}}}
+
+/* FOOTER */
+$('sitemap').innerHTML=`<div><h4 class="font-bold">Chillout Prod</h4><p class="mt-3 text-sm text-zinc-400">Istanbul-based digital solution studio for production, post-production and digital growth — working remotely worldwide.</p><ul class="mt-4 space-y-2 text-sm text-zinc-400"><li><a class="hover:text-white" href="#top" onclick="goTop(event)">Home</a></li><li><button class="hover:text-white" onclick="go('pipeline')">Remote Workflow</button></li><li><button class="hover:text-white" onclick="go('portfolio')">Portfolio</button></li><li><button class="hover:text-white" onclick="go('faq')">FAQ</button></li><li><button class="hover:text-white" onclick="go('contact')">Contact</button></li></ul></div>`+C.map(c=>`<div><h4 class="mono text-xs text-amber uppercase tracking-wider">${c.n}</h4><ul class="mt-4 space-y-2 text-sm text-zinc-400">${c.s.map(s=>`<li><button class="hover:text-white text-left" onclick="goService('${s[0]}')">${s[1]}</button></li>`).join('')}</ul></div>`).join('');
+const Z=[['Istanbul (HQ)','Europe/Istanbul'],['Los Angeles','America/Los_Angeles'],['New York','America/New_York'],['London','Europe/London'],['Tunis','Africa/Tunis'],['Dubai','Asia/Dubai'],['Singapore','Asia/Singapore']];
+function zones(){$('zones').innerHTML=Z.map(z=>{const d=new Date(),h=+new Intl.DateTimeFormat('en-GB',{hour:'2-digit',hour12:false,timeZone:z[1]}).format(d)%24,t=new Intl.DateTimeFormat('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:z[1]}).format(d),on=h>=9&&h<19;return `<div class="bd rounded-lg px-4 py-3 mono text-xs"><div class="flex items-center gap-2"><span class="w-2 h-2 rounded-full ${on?'bg-cyan':'bg-zinc-600'}"></span>${z[0]}</div><div class="mt-1 ${on?'text-white':'text-zinc-500'}">${t} · ${on?'Live crew':'Async queue'}</div></div>`}).join('')}
+$('yr').textContent=new Date().getFullYear();
+/* CONTACT CONFIG — email and WhatsApp numbers (digits only, with country code) */
+const CONTACT={email:'chillouttravelinfo@gmail.com',whatsapp:{tr:'905825508279',tn:'21650699075'}};let BT='';
+function mailTo(s,b){location.href='mailto:'+CONTACT.email+'?subject='+encodeURIComponent('Chillout Prod — '+s)+'&body='+encodeURIComponent(b||'')}
+function waTo(t,line){window.open('https://wa.me/'+(CONTACT.whatsapp[line]||CONTACT.whatsapp.tr)+'?text='+encodeURIComponent(t||''),'_blank','noopener')}
+function sendBrief(whatsapp){if(whatsapp)waTo(BT,whatsapp);else mailTo('Project brief',BT)}
+function sendContact(){const n=$('cName').value.trim(),m=$('cMail').value.trim(),g=$('cMsg').value.trim();if(!n||!/^\S+@\S+\.\S+$/.test(m)||!g){$('cNote').textContent='Please add your name, a valid email and a message.';return}$('cNote').textContent='Opening your email app…';mailTo('Enquiry from '+n,g+'\n\n— '+n+' ('+m+')')}
+function renderTestimonials(){$('testi').innerHTML=testimonials.map((t,index)=>`<figure class='card p-6'>${published.copy?.['testimonial-quote-'+index]&&published.copy?.['testimonial-credit-'+index]?'':"<span class='mono text-[10px] text-amber'>SAMPLE</span>"}<blockquote class='mt-3 text-zinc-200'>${esc(copy('testimonial-quote-'+index,t[0]))}</blockquote><figcaption class='mt-4 mono text-xs text-zinc-500'>${esc(copy('testimonial-credit-'+index,t[1]))}</figcaption></figure>`).join('');}
+function renderFaq(){$('faqList').innerHTML=faq.map((f,index)=>`<details class='card p-5 group'><summary class='cursor-pointer font-semibold list-none flex justify-between gap-4'>${esc(copy('faq-question-'+index,f[0]))}<span class='text-amber'>+</span></summary><p class='mt-3 text-sm text-zinc-400'>${esc(copy('faq-answer-'+index,f[1]))}</p></details>`).join('');}
+Object.assign(window,{pickDesign,go,goTop,goService,pv,dpv,setTab,toggle,showReel,genBrief,mailTo,waTo,sendBrief,sendContact});
+renderNavigation();renderTabs();renderCards();renderPf();renderChips();renderSteps();renderTestimonials();renderFaq();zones();initReel();setInterval(zones,60000);
+$('reelPrevious').onclick=()=>showReel(ri-1,true);
+$('reelNext').onclick=()=>showReel(ri+1,true);
+$('reelService').onclick=()=>goService(ALL[ri].id);
+$('rAddB').onclick=()=>toggle(ALL[ri].id);
+$('rPlay').onclick=()=>{rp=!rp;$('rPlay').textContent=rp?'❚❚':'▶'};
+$('reelVideo').onclick=()=>openVideo('service-'+ALL[ri].id,ALL[ri].t);
+$('pfGrid').onclick=event=>{
+  const button=event.target.closest('[data-play]');
+  const project=pfItems().find(entry=>entry.id===button?.dataset.play);
+  if(project)playVideo(videoSource(project.video),project.title,project.format==='vertical');
+};
+$('videoDialog').addEventListener('close',()=>$('videoPlayer').replaceChildren());
+
+function openVideo(slot,title){playVideo(videoSource(media(slot,'video')),title,false)}
+function playVideo(source,title,vertical){
+  if(!source)return;
+  const player=document.createElement(source.type==='embed'?'iframe':'video');
+  player.className='w-full h-full';
+  if(source.type==='embed'){
+    player.title=title;
+    player.allow='autoplay; encrypted-media; fullscreen; picture-in-picture';
+    player.allowFullscreen=true;
+    player.referrerPolicy='strict-origin-when-cross-origin';
+  }else{
+    player.controls=true;
+    player.playsInline=true;
+    player.autoplay=true;
+  }
+  player.src=source.url;
+  $('videoTitle').textContent=title;
+  $('videoPlayer').replaceChildren(player);
+  $('videoDialog').style.width=vertical?'min(92vw,calc(80vh * 9 / 16 + 2rem),26rem)':'';
+  $('videoPlayer').style.aspectRatio=vertical?'9 / 16':'';
+  $('videoDialog').showModal();
+}
+
+async function loadPublishedContent(){
+  let response;
+  try{
+    response=await fetch('/api/editor/content',{signal:AbortSignal.timeout(16000)});
+    if(!response.ok)return;
+    published=await response.json();
+  }catch{return;}
+  for(const [,fields] of copyGroups){
+    for(const [key,,selector,attribute] of fields){
+      if(!selector||typeof published.copy?.[key]!=='string')continue;
+      const target=document.querySelector(selector);
+      if(attribute)target?.setAttribute(attribute,published.copy[key]);
+      else if(target)target.textContent=published.copy[key];
+    }
+  }
+  const logos=logoSlots.filter(slot=>imageUrl(media(slot.id,'image')));
+  if(logos.length){
+    $('sampleLogos').hidden=true;
+    $('clientLogos').replaceChildren(...logos.map(slot=>{
+      const box=document.createElement('div');
+      box.className='bd rounded-lg h-16 grid place-items-center p-2';
+      const img=document.createElement('img');
+      img.className='max-w-full max-h-12 object-contain';
+      img.src=imageUrl(media(slot.id,'image'));
+      img.alt=media(slot.id,'name',slot.label);
+      img.loading='lazy';
+      box.append(img);
+      return box;
+    }));
+  }
+  ALL=serviceCatalog();
+  for(const key of Object.keys(_c))delete _c[key];
+  renderNavigation();renderCards();renderReelStrip();renderSteps();renderPf();renderChips();renderTestimonials();renderFaq();
+}
+loadPublishedContent();
+</script>
+</body>
+</html>
