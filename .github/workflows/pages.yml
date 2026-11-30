@@ -24,12 +24,12 @@ jobs:
       - uses: actions/checkout@v5
 
       # The site is served from /chilloutprod/, so root paths like "/assets/..."
-      # are made relative in the published copy only (source files stay unchanged for Netlify).
+      # become "./assets/..." in the published copy only (source files stay unchanged for Netlify).
       - name: Prepare public folder for GitHub Pages
         run: |
           mkdir -p _site
           cp -r public/. _site/
-          sed -i -E "s#([\"'\`(])/assets/#\1assets/#g" _site/index.html
+          sed -i -E "s#([\"'\`(])/assets/#\1./assets/#g" _site/index.html
           touch _site/.nojekyll
 
       - uses: actions/configure-pages@v5
