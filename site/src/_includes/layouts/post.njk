@@ -1,0 +1,25 @@
+---
+layout: layouts/base.njk
+---
+<article>
+  <header class="relative overflow-hidden border-b border-white/[.08]">
+    <div class="absolute inset-0 grid-bg"></div>
+    <div class="relative max-w-3xl mx-auto px-5 pt-12 pb-10">
+      <a href="/blog/" class="mono text-xs text-zinc-500 hover:text-white">← {{ settings.blog.title | upper }}</a>
+      <p class="mt-6 mono text-xs text-amber tracking-widest"><time datetime="{{ page.date | isoDate }}">{{ page.date | readableDate }}</time>{% if author %} · {{ author }}{% endif %}</p>
+      <h1 class="mt-3 text-4xl md:text-5xl font-extrabold">{{ title }}</h1>
+      {%- if excerpt %}<p class="mt-5 text-lg text-zinc-400">{{ excerpt }}</p>{% endif %}
+      {%- if tags_list.length %}<div class="mt-5 flex flex-wrap gap-2">{% for t in tags_list %}<span class="mono text-[10px] bd rounded-full px-2.5 py-1 text-cyan">{{ t }}</span>{% endfor %}</div>{% endif %}
+    </div>
+  </header>
+  {%- if cover %}<div class="max-w-5xl mx-auto px-5 pt-10"><img src="{{ cover }}" alt="" class="w-full rounded-2xl bd"></div>{% endif %}
+  <div class="max-w-3xl mx-auto px-5 py-12 rich">{{ content | safe }}</div>
+  {%- set blocksList = blocks %}{% include "partials-blocks.njk" %}
+</article>
+{%- set others = collections.posts | excludeUrl(page.url) %}
+{%- if others.length %}
+<section class="border-t border-white/[.08] bg-card/40"><div class="max-w-7xl mx-auto px-5 py-16">
+  <p class="mono text-xs text-amber tracking-widest">// MORE FROM THE {{ settings.blog.title | upper }}</p>
+  <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">{% for post in others | limit(3) %}{% include "partials/post-card.njk" %}{% endfor %}</div>
+</div></section>
+{%- endif %}

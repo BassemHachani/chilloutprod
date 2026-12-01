@@ -1,0 +1,30 @@
+---
+layout: layouts/base.njk
+---
+{%- set vertical = format == 'vertical' %}
+<section class="relative overflow-hidden border-b border-white/[.08]">
+  <div class="absolute inset-0 grid-bg"></div>
+  <div class="relative max-w-5xl mx-auto px-5 pt-12 pb-12">
+    <a href="/work/" class="mono text-xs text-zinc-500 hover:text-white">← ALL WORK</a>
+    <p class="mt-6 mono text-xs text-amber tracking-widest">// CASE STUDY{% if client %} · {{ client | upper }}{% endif %}</p>
+    <h1 class="mt-3 text-4xl md:text-6xl font-extrabold">{{ title }}</h1>
+    {%- if summary %}<p class="mt-5 text-lg text-zinc-400 max-w-3xl">{{ summary }}</p>{% endif %}
+    {%- if facts.length %}<dl class="mt-8 grid grid-cols-2 md:grid-cols-4 gap-3 mono text-xs">{% for f in facts %}<div class="bd rounded-lg p-3"><dt class="text-zinc-500 uppercase">{{ f.label }}</dt><dd class="text-white mt-1">{{ f.value }}</dd></div>{% endfor %}</dl>{% endif %}
+  </div>
+</section>
+<section class="max-w-5xl mx-auto px-5 py-10">
+  <div class="{{ 'aspect-[9/16] max-w-md mx-auto' if vertical else 'aspect-video' }} relative rounded-2xl overflow-hidden bd bg-gradient-to-br from-[#0B2A5C] via-plum to-amber">
+    {%- if cover %}<img src="{{ cover }}" alt="{{ title }}" class="absolute inset-0 w-full h-full object-cover">{% endif %}
+    {%- if video %}<button type="button" data-video="{{ video }}" data-title="{{ title }}" data-vertical="{{ vertical }}" class="group absolute inset-0 grid place-items-center" aria-label="Play {{ title }}"><span class="w-16 h-16 rounded-full bg-obs/80 bd grid place-items-center text-xl group-hover:bg-amber group-hover:text-obs transition">▶</span></button>{% endif %}
+  </div>
+</section>
+{%- if content | trim %}<section class="max-w-3xl mx-auto px-5 py-10 rich">{{ content | safe }}</section>{% endif %}
+{%- if gallery.length %}{% set b = { type: 'gallery', images: gallery } %}{% include "blocks/gallery.njk" %}{% endif %}
+{%- set blocksList = blocks %}{% include "partials-blocks.njk" %}
+{%- set more = collections.work | excludeUrl(page.url) %}
+{%- if more.length %}
+<section class="border-t border-white/[.08] bg-card/40"><div class="max-w-7xl mx-auto px-5 py-16">
+  <p class="mono text-xs text-amber tracking-widest">// MORE WORK</p>
+  <div class="mt-6 columns-1 sm:columns-2 lg:columns-3 gap-4">{% for p in more | limit(3) %}{% include "partials/work-card.njk" %}{% endfor %}</div>
+</div></section>
+{%- endif %}
