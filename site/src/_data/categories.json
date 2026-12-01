@@ -1,0 +1,22 @@
+{
+  "categories": [
+    {
+      "id": "post",
+      "name": "Post-Production",
+      "icon": "◐",
+      "description": ""
+    },
+    {
+      "id": "prod",
+      "name": "Video Production",
+      "icon": "●",
+      "description": ""
+    },
+    {
+      "id": "dig",
+      "name": "Digital & Social Media",
+      "icon": "▲",
+      "description": ""
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "groups": [
+    {
+      "id": "web",
+      "name": "Web Design & Development",
+      "items": [
+        {
+          "id": "uiux",
+          "title": "UI/UX Design",
+          "description": "Wireframes, prototypes & design systems",
+          "image": "/media/656ac75a-afc2-42f2-95b1-3d2ef1d374de.webp",
+          "link": ""
+        },
+        {
+          "id": "website",
+          "title": "Custom Website Design",
+          "description": "Responsive corporate sites & landing pages",
+          "image": "/media/0c1ad84d-bef2-4703-be98-c200aad6982a.jpg",
+          "link": ""
+        },
+        {
+          "id": "ecom",
+          "title": "E-Commerce Development",
+          "description": "Online stores & payment integrations",
+          "image": "/media/974ffdd5-2d51-4d17-b51b-354936131582.jpg",
+          "link": ""
+        },
+        {
+          "id": "cms",
+          "title": "CMS & Front-End Builds",
+          "description": "WordPress, Webflow & custom development",
+          "image": "/media/7734bd16-ec20-485f-b635-46bbc2ba91ea.webp",
+          "link": ""
+        },
+        {
+          "id": "speed",
+          "title": "Redesign & Speed Optimization",
+          "description": "Modern refreshes, SEO & Core Web Vitals",
+          "image": "/media/904b88b8-cc00-45da-8091-7959fa1fb5ab.jpg",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "print",
+      "name": "Print Design",
+      "items": [
+        {
+          "id": "stationery",
+          "title": "Brand Stationery",
+          "description": "Business cards, letterheads & folders",
+          "image": "/media/eeb5e4ec-3f2a-4787-8f12-6908b4afffcd.png",
+          "link": ""
+        },
+        {
+          "id": "brochure",
+          "title": "Brochures & Flyers",
+          "description": "Marketing & promotional print collateral",
+          "image": "/media/a355fb11-c64a-4275-8523-f2bf5232867b.jpg",
+          "link": ""
+        },
+        {
+          "id": "signage",
+          "title": "Large Format & Signage",
+          "description": "Roll-up banners, booths & posters",
+          "image": "/media/5e66b7d7-d594-4cbf-a9dc-6970f53362ab.jpg",
+          "link": ""
+        },
+        {
+          "id": "catalog",
+          "title": "Catalogs & Profiles",
+          "description": "Editorial layouts & company reports",
+          "image": "/media/77be7816-6651-46bf-9e72-0cfcbef37aea.png",
+          "link": ""
+        },
+        {
+          "id": "packaging",
+          "title": "Packaging & Pre-Press",
+          "description": "Labels, boxes & press-ready CMYK files",
+          "image": "/media/7cb25e46-13ed-4242-ad28-eb220b847f66.jpg",
+          "link": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "site_url": "https://bassemhachani.github.io",
+  "site_title": "Chillout Prod — Digital Solution · Cinema-Grade Media Production, Istanbul",
+  "title_suffix": " — Chillout Prod",
+  "seo_description": "Chillout Prod — Digital Solution. Istanbul-based media production, post-production and digital content studio by Chillout Seyahat ve Eğlence Hizmetleri Ltd. Şti. Cinema-grade work, zero geographic limits.",
+  "og_title": "Chillout Prod",
+  "og_description": "Remote video production, post-production and digital growth for brands, creators and agencies worldwide.",
+  "og_image": "/assets/chillout-prod-logo.png",
+  "brand_line1": "CHILLOUT PROD",
+  "brand_line2": "DIGITAL SOLUTION",
+  "logo": "/assets/chillout-prod-mark.svg",
+  "header_cta": {
+    "label": "Start a Project",
+    "link": "#brief",
+    "show_count": true
+  },
+  "contact": {
+    "email": "chillouttravelinfo@gmail.com",
+    "phones": [
+      {
+        "label": "TÜRKİYE · PHONE / WHATSAPP",
+        "display": "+90 582 550 82 79",
+        "number": "905825508279",
+        "whatsapp": true,
+        "whatsapp_label": "WhatsApp Türkiye"
+      },
+      {
+        "label": "TUNISIA · PHONE / WHATSAPP",
+        "display": "+216 50 699 075",
+        "number": "21650699075",
+        "whatsapp": true,
+        "whatsapp_label": "WhatsApp Tunisia"
+      },
+      {
+        "label": "ISTANBUL OFFICE",
+        "display": "+90 212 269 02 96",
+        "number": "902122690296",
+        "whatsapp": false,
+        "whatsapp_label": ""
+      }
+    ],
+    "address": "Sultan Selim Mah. Eski Büyükdere Cad. No: 61 İç Kapı No: 2\nKağıthane / İstanbul, Türkiye",
+    "map_link": "https://www.google.com/maps/search/?api=1&query=Sultan+Selim+Mah.+Eski+B%C3%BCy%C3%BCkdere+Cad.+No%3A61+K%C3%A2%C4%9F%C4%B1thane+%C4%B0stanbul",
+    "whatsapp_message": "Hello Chillout Prod, I’d like to discuss a project.",
+    "email_subject_prefix": "Chillout Prod — "
+  },
+  "footer": {
+    "about_title": "Chillout Prod",
+    "about_text": "Istanbul-based digital solution studio for production, post-production and digital growth — working remotely worldwide.",
+    "quick_links": [
+      {
+        "label": "Home",
+        "link": "/"
+      },
+      {
+        "label": "Remote Workflow",
+        "link": "#pipeline"
+      },
+      {
+        "label": "Portfolio",
+        "link": "#portfolio"
+      },
+      {
+        "label": "Blog",
+        "link": "/blog/"
+      },
+      {
+        "label": "FAQ",
+        "link": "#faq"
+      },
+      {
+        "label": "Contact",
+        "link": "#contact"
+      }
+    ],
+    "show_service_columns": true,
+    "zones_title": "REMOTE TIME-ZONE AVAILABILITY",
+    "zones": [
+      {
+        "name": "Istanbul (HQ)",
+        "timezone": "Europe/Istanbul"
+      },
+      {
+        "name": "Los Angeles",
+        "timezone": "America/Los_Angeles"
+      },
+      {
+        "name": "New York",
+        "timezone": "America/New_York"
+      },
+      {
+        "name": "London",
+        "timezone": "Europe/London"
+      },
+      {
+        "name": "Tunis",
+        "timezone": "Africa/Tunis"
+      },
+      {
+        "name": "Dubai",
+        "timezone": "Asia/Dubai"
+      },
+      {
+        "name": "Singapore",
+        "timezone": "Asia/Singapore"
+      }
+    ],
+    "working_hours": {
+      "start": 9,
+      "end": 19,
+      "live_label": "Live crew",
+      "off_label": "Async queue"
+    },
+    "company_title": "COMPANY INFORMATION",
+    "company_info": [
+      {
+        "label": "Trade name",
+        "value": "Chillout Seyahat ve Eğlence Hizmetleri Limited Şirketi"
+      },
+      {
+        "label": "Registered address",
+        "value": "Sultan Selim Mah. Eski Büyükdere Cad. No: 61 İç Kapı No: 2, Kağıthane / İstanbul"
+      },
+      {
+        "label": "Phone",
+        "value": "+90 212 269 02 96",
+        "link": "tel:+902122690296"
+      },
+      {
+        "label": "Email",
+        "value": "chillouttravelinfo@gmail.com",
+        "link": "mailto:chillouttravelinfo@gmail.com"
+      },
+      {
+        "label": "Phone / WhatsApp",
+        "value": "+90 582 550 82 79 (Türkiye)\n+216 50 699 075 (Tunisia)"
+      },
+      {
+        "label": "Tax office / Tax ID (VKN)",
+        "value": "Maslak · 2091571206",
+        "mono": true
+      },
+      {
+        "label": "MERSIS No",
+        "value": "0209-1571-2060-0001",
+        "mono": true
+      },
+      {
+        "label": "Trade Registry No / ITO Chamber No",
+        "value": "351734-5 · 1342347",
+        "mono": true
+      }
+    ],
+    "copyright": "Chillout Prod — a brand of Chillout Seyahat ve Eğlence Hizmetleri Ltd. Şti. Established 2022 in Istanbul. All rights reserved.",
+    "extra_columns": [],
+    "social_links": []
+  },
+  "blog": {
+    "title": "Journal",
+    "eyebrow": "// BLOG",
+    "intro": "News, behind-the-scenes and production notes from the Chillout Prod studio.",
+    "per_page": 12
+  },
+  "work": {
+    "title": "Selected work.",
+    "eyebrow": "// PORTFOLIO",
+    "intro": "Productions, edits and campaigns delivered by the Chillout Prod remote studio."
+  },
+  "head_html": "",
+  "body_html": ""
+}

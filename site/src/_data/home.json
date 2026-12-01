@@ -1,0 +1,235 @@
+{
+  "seo_title": "",
+  "seo_description": "",
+  "sections": [
+    {
+      "type": "hero",
+      "eyebrow": "ISTANBUL HQ • GLOBAL REMOTE STUDIO • 24/7 CLOUD PIPELINE",
+      "title": "WE CREATE. YOU CONNECT.",
+      "accent": "Zero Geographic Limits.",
+      "text": "Chillout Prod is an Istanbul-based digital solution studio delivering end-to-end remote video production, post-production and digital growth for brands, creators and agencies worldwide — one cloud pipeline, one crew network, one team accountable for the result.",
+      "buttons": [
+        {
+          "label": "Explore Services",
+          "link": "#services",
+          "style": "primary"
+        },
+        {
+          "label": "Build a Project Brief",
+          "link": "#brief",
+          "style": "outline"
+        },
+        {
+          "label": "▶ Watch the Reel",
+          "link": "#reel",
+          "style": "text"
+        }
+      ],
+      "stats": [
+        {
+          "value": "4K/8K RAW",
+          "label": "Cloud Workflow"
+        },
+        {
+          "value": "48h",
+          "label": "Rapid Turnaround"
+        },
+        {
+          "value": "Global",
+          "label": "Crew Network"
+        },
+        {
+          "value": "Full-Stack",
+          "label": "Media"
+        }
+      ],
+      "background": "",
+      "glow": true
+    },
+    {
+      "type": "reel",
+      "anchor": "reel",
+      "eyebrow": "// SERVICES REEL",
+      "heading": "See every service in motion.",
+      "seconds": 6
+    },
+    {
+      "type": "services",
+      "anchor": "services",
+      "eyebrow": "// SERVICES",
+      "heading": "Fifteen ways to ship better media.",
+      "all_label": "All Services"
+    },
+    {
+      "type": "pipeline",
+      "anchor": "pipeline",
+      "eyebrow": "// REMOTE WORKFLOW",
+      "heading": "How our remote pipeline works.",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Cloud Ingest",
+          "text": "Frame.io / MASV / LucidLink raw footage upload with checksum verification.",
+          "detail": "UPLOAD · 10 Gbps"
+        },
+        {
+          "number": "02",
+          "title": "Live Remote Review",
+          "text": "Real-time color-accurate streaming and timecoded feedback from anywhere.",
+          "detail": "REVIEW · Timecoded"
+        },
+        {
+          "number": "03",
+          "title": "Multi-Format Mastering",
+          "text": "16:9 broadcast, 9:16 social and localized masters from a single grade.",
+          "detail": "MASTER · 16:9 / 9:16"
+        },
+        {
+          "number": "04",
+          "title": "Publish & Scale",
+          "text": "Direct channel deployment and performance-driven iteration.",
+          "detail": "DEPLOY · Analytics"
+        }
+      ]
+    },
+    {
+      "type": "portfolio",
+      "anchor": "portfolio",
+      "eyebrow": "// PORTFOLIO",
+      "heading": "Selected work.",
+      "limit": 9,
+      "featured_only": false,
+      "view_all_label": "View all work →",
+      "empty_text": "New projects are being added. Check back soon or ask us for our latest reel."
+    },
+    {
+      "type": "brief",
+      "anchor": "brief",
+      "eyebrow": "// PROJECT BRIEF",
+      "heading": "Build your brief.",
+      "text": "Services you add appear below. Set your timeline, footage volume and contact details to generate an instant summary.",
+      "timeline_options": [
+        "Rush (under 72h)",
+        "Standard (1–2 weeks)",
+        "Extended (3–6 weeks)",
+        "Ongoing retainer"
+      ],
+      "timeline_default": "Standard (1–2 weeks)",
+      "footage_options": [
+        "Under 1 hour",
+        "1–10 hours",
+        "10–50 hours",
+        "50+ hours / multi-day"
+      ],
+      "footage_default": "1–10 hours",
+      "name_placeholder": "Your name",
+      "email_placeholder": "you@company.com",
+      "button_label": "Generate Summary",
+      "summary_title": "Brief Summary"
+    },
+    {
+      "type": "about",
+      "anchor": "about",
+      "eyebrow": "// WHY CHILLOUT",
+      "heading": "One remote studio. Every format. One accountable team.",
+      "benefits": [
+        {
+          "number": "01",
+          "title": "Full-stack under one roof",
+          "text": "From shoot to edit, grade, sound, localization and publishing — no hand-offs between vendors."
+        },
+        {
+          "number": "02",
+          "title": "Color-accurate remote review",
+          "text": "Approve cuts and grades live with timecoded feedback, wherever you are."
+        },
+        {
+          "number": "03",
+          "title": "Built for every screen",
+          "text": "Broadcast, YouTube, Reels and live — mastered from one source in the right spec."
+        }
+      ],
+      "company_label": "THE COMPANY",
+      "company_text": "Chillout Prod is the media and digital production brand of **Chillout Seyahat ve Eğlence Hizmetleri Limited Şirketi**, registered with the Istanbul Chamber of Commerce in January 2022 and headquartered in Kağıthane, Istanbul. Alongside film, video, TV programming and digital content, the company runs public relations, entertainment and art organizations, and travel & tourism projects — so productions can include crew travel, location logistics and events from one partner.",
+      "leadership_label": "LEADERSHIP",
+      "leaders": [
+        {
+          "name": "Bassam Hachani",
+          "role": "Chairman of the Board of Managers"
+        },
+        {
+          "name": "Ines Ouni",
+          "role": "Managing Director"
+        }
+      ]
+    },
+    {
+      "type": "clients",
+      "anchor": "clients",
+      "eyebrow": "// TRUSTED BY",
+      "logos": [],
+      "placeholder_count": 6,
+      "testimonials": [
+        {
+          "quote": "“Sample quote — the cut, grade and delivery all arrived on one schedule.”",
+          "credit": "Creative Director · Brand client",
+          "sample": true
+        },
+        {
+          "quote": "“Sample quote — remote review made approvals painless across time zones.”",
+          "credit": "Head of Content · Media company",
+          "sample": true
+        },
+        {
+          "quote": "“Sample quote — our Shorts output tripled without adding headcount.”",
+          "credit": "Founder · Creator brand",
+          "sample": true
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "anchor": "faq",
+      "eyebrow": "// FAQ",
+      "heading": "Before you start.",
+      "items": [
+        {
+          "question": "How fast can you turn projects around?",
+          "answer": "Rapid edits ship in about 48 hours; each service card lists its typical turnaround."
+        },
+        {
+          "question": "How do we send raw footage?",
+          "answer": "Through a cloud ingest link (Frame.io, MASV or LucidLink), with checksum verification."
+        },
+        {
+          "question": "How does review and approval work?",
+          "answer": "You review color-accurate streams and leave timecoded notes in real time, from anywhere."
+        },
+        {
+          "question": "Which formats do you deliver?",
+          "answer": "16:9 broadcast, 9:16 social and localized masters, plus captions and subtitle files."
+        },
+        {
+          "question": "Where are you based?",
+          "answer": "Our head office is in Kağıthane, Istanbul (Chillout Seyahat ve Eğlence Hizmetleri Ltd. Şti.), and our remote pipeline and crew network let us deliver for clients worldwide."
+        },
+        {
+          "question": "Can you handle a whole project, from shoot to publish?",
+          "answer": "Yes — remote directed shoots, post-production and channel publishing all run in one pipeline."
+        }
+      ]
+    },
+    {
+      "type": "contact",
+      "anchor": "contact",
+      "eyebrow": "// CONTACT",
+      "heading": "Let’s make something.",
+      "text": "Tell us about your project. Prefer to start with a brief? Add services above and send it straight from the summary.",
+      "name_placeholder": "Your name",
+      "email_placeholder": "Email",
+      "message_placeholder": "Tell us about your project",
+      "button_label": "Send Message",
+      "show_form": true
+    }
+  ]
+}

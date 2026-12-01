@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "label": "Web Design & Development",
+      "type": "menu_group",
+      "group": "web"
+    },
+    {
+      "label": "Print Design",
+      "type": "menu_group",
+      "group": "print"
+    },
+    {
+      "label": "Post-Production",
+      "type": "category",
+      "category": "post"
+    },
+    {
+      "label": "Video Production",
+      "type": "category",
+      "category": "prod"
+    },
+    {
+      "label": "Digital & Social Media",
+      "type": "category",
+      "category": "dig"
+    },
+    {
+      "label": "Workflow",
+      "type": "link",
+      "link": "#pipeline",
+      "mobile_label": "Remote Workflow"
+    },
+    {
+      "label": "Portfolio",
+      "type": "link",
+      "link": "#portfolio"
+    }
+  ]
+}
