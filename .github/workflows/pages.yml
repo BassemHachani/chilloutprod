@@ -1,5 +1,7 @@
 name: Deploy site to GitHub Pages
 
+# Builds the Eleventy site in site/ (content edited through the CMS at /admin/)
+# and publishes it at https://bassemhachani.github.io/chilloutprod/
 on:
   push:
     branches: [main]
@@ -20,35 +22,36 @@ jobs:
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
+    defaults:
+      run:
+        working-directory: site
     steps:
       - uses: actions/checkout@v5
 
-      # GitHub Pages has no Netlify backend, so the published copy is adapted here.
-      # Source files stay unchanged, so the Netlify version keeps working.
-      #  - root paths "/assets/..." become "./assets/..." (site lives under /chilloutprod/)
-      #  - editor content and images come from the pages-snapshot/ folder
-      #    instead of /api/editor (update pages-snapshot/ to refresh them)
-      #  - the social preview image points to this GitHub site instead of Netlify
-      - name: Prepare public folder for GitHub Pages
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+
+      - name: Install
         run: |
-          mkdir -p _site
-          cp -r public/. _site/
-          cp pages-snapshot/content.json _site/content.json
-          cp -r pages-snapshot/images _site/images
-          sed -i -E "s#([\"'\`(])/assets/#\1./assets/#g" _site/index.html
-          sed -i "s#/api/editor/content#./content.json#g" _site/index.html
-          sed -i "s#/api/editor/images/#./images/#g" _site/assets/catalog.mjs
-          sed -i "s#https://chillout-media.netlify.app/assets/#https://bassemhachani.github.io/chilloutprod/assets/#g" _site/index.html
-          grep -q "./content.json" _site/index.html
-          grep -q "./images/" _site/assets/catalog.mjs
-          ! grep -q "netlify.app" _site/index.html
+          npm install --no-audit --no-fund
+          python3 -c "import yaml" 2>/dev/null || python3 -m pip install --user pyyaml
+
+      - name: Generate CMS config
+        run: python3 tools/make-cms-config.py
+
+      - name: Build site
+        env:
+          PATH_PREFIX: /chilloutprod/
+        run: |
+          npx @11ty/eleventy
           touch _site/.nojekyll
 
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v4
         with:
-          path: _site
+          path: site/_site
 
       - id: deployment
         uses: actions/deploy-pages@v4
