@@ -1,0 +1,14 @@
+{%- set vertical = p.data.format == 'vertical' -%}
+<article class="card overflow-hidden group mb-4 break-inside-avoid">
+  <div class="{{ 'aspect-[9/16]' if vertical else 'aspect-video' }} relative grid place-items-center overflow-hidden bg-gradient-to-br from-[#0B2A5C] via-plum to-amber">
+    {%- if p.data.cover %}<img src="{{ p.data.cover }}" alt="" loading="lazy" class="zoom absolute inset-0 w-full h-full object-cover">{% endif %}
+    {%- if p.data.video %}<button type="button" class="absolute inset-0 w-full grid place-items-center" data-video="{{ p.data.video }}" data-title="{{ p.data.title }}" data-vertical="{{ vertical }}" aria-label="Play {{ p.data.title }}"><span class="w-12 h-12 rounded-full bg-obs/80 bd grid place-items-center group-hover:bg-amber group-hover:text-obs transition">▶</span></button>
+    {%- elif p.data.case_study %}<a href="{{ p.url }}" class="absolute inset-0" aria-label="{{ p.data.title }}"></a>{% endif %}
+    <span class="pointer-events-none mono absolute bottom-3 left-3 text-[10px] bg-obs/70 rounded px-2 py-1">{{ '9:16 · Vertical' if vertical else '16:9 · Horizontal' }}</span>
+  </div>
+  <div class="p-4">
+    <h3 class="font-bold">{% if p.data.case_study %}<a href="{{ p.url }}" class="hover:text-amber">{{ p.data.title }}</a>{% else %}{{ p.data.title }}{% endif %}</h3>
+    {%- if p.data.client %}<p class="mt-1.5 text-sm text-zinc-400">{{ p.data.client }}</p>{% endif %}
+    {%- if p.data.case_study %}<a href="{{ p.url }}" class="mt-3 inline-block text-sm font-semibold text-cyan hover:text-white">Read case study →</a>{% endif %}
+  </div>
+</article>
