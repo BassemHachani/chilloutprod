@@ -177,11 +177,127 @@
     {
       "type": "clients",
       "anchor": "clients",
-      "eyebrow": "// TRUSTED BY",
-      "logos": [],
+      "eyebrow": "// OUR TEAM HAS WORKED WITH",
+      "logos": [
+        {
+          "name": "Al Qatiba TV",
+          "group": "Broadcasters",
+          "image": "",
+          "link": ""
+        },
+        {
+          "name": "Libyan National TV",
+          "group": "Broadcasters",
+          "image": "",
+          "link": ""
+        },
+        {
+          "name": "TRT World Forum",
+          "group": "Broadcasters",
+          "image": "",
+          "link": ""
+        },
+        {
+          "name": "Salam TV",
+          "group": "Broadcasters",
+          "image": "",
+          "link": ""
+        },
+        {
+          "name": "Alnabaa TV",
+          "group": "Broadcasters",
+          "image": "",
+          "link": ""
+        },
+        {
+          "name": "Elhiwar Ettounsi TV",
+          "group": "Broadcasters",
+          "image": "",
+          "link": ""
+        },
+        {
+          "name": "Libya Panorama TV",
+          "group": "Broadcasters",
+          "image": "",
+          "link": ""
+        },
+        {
+          "name": "Al Wataniya 1",
+          "group": "Broadcasters",
+          "image": "",
+          "link": ""
+        },
+        {
+          "name": "Porsche",
+          "group": "Brands",
+          "image": "",
+          "link": ""
+        },
+        {
+          "name": "Coca-Cola",
+          "group": "Brands",
+          "image": "",
+          "link": ""
+        },
+        {
+          "name": "Orange",
+          "group": "Brands",
+          "image": "",
+          "link": ""
+        },
+        {
+          "name": "KIA",
+          "group": "Brands",
+          "image": "",
+          "link": ""
+        },
+        {
+          "name": "Ooredoo",
+          "group": "Brands",
+          "image": "",
+          "link": ""
+        },
+        {
+          "name": "Carrefour",
+          "group": "Brands",
+          "image": "",
+          "link": ""
+        },
+        {
+          "name": "L’Oréal",
+          "group": "Brands",
+          "image": "",
+          "link": ""
+        },
+        {
+          "name": "Michelin",
+          "group": "Brands",
+          "image": "",
+          "link": ""
+        },
+        {
+          "name": "Motul",
+          "group": "Brands",
+          "image": "",
+          "link": ""
+        },
+        {
+          "name": "UNESCO",
+          "group": "Institutions",
+          "image": "",
+          "link": ""
+        },
+        {
+          "name": "African Development Bank",
+          "group": "Institutions",
+          "image": "",
+          "link": ""
+        }
+      ],
       "placeholder_count": 6,
       "testimonials": [],
-      "hidden": true
+      "hidden": false,
+      "heading": "Broadcasters, brands and institutions we have produced for."
     },
     {
       "type": "faq",

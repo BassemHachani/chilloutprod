@@ -89,7 +89,7 @@ BLOCKS = [
         opt(lst("leaders", "People", [s("name", "Name"), s("role", "Role"), opt(img("photo", "Photo"))], summary="{{fields.name}}"))] + section_common()},
     {"name": "clients", "label": "Client logos + testimonials", "summary": "{{fields.eyebrow}}", "fields":
         heading_fields(False) + [
-        opt(lst("logos", "Client logos", [s("name", "Client name"), img("image", "Logo"), opt(s("link", "Website"))], summary="{{fields.name}}")),
+        opt(lst("logos", "Client logos", [s("name", "Client name"), opt(sel("group", "Group", ["Broadcasters", "Brands", "Institutions"], default="Brands")), opt(img("image", "Logo (optional: the name shows until you add one)")), opt(s("link", "Website"))], summary="{{fields.name}}")),
         opt(num("placeholder_count", "Placeholder boxes when no logos", default=6)),
         opt(lst("testimonials", "Testimonials", [t("quote", "Quote"), s("credit", "Name · role"), opt(b("sample", "Mark as sample", default=False))], summary="{{fields.credit}}"))] + section_common()},
     {"name": "testimonials", "label": "Testimonials", "summary": "{{fields.heading}}", "fields":
