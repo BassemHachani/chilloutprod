@@ -1,0 +1,21 @@
+---
+permalink: /blog/feed.xml
+eleventyExcludeFromCollections: true
+---
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>{{ settings.og_title }} — {{ settings.blog.title }}</title>
+  <link href="{{ settings.site_url }}{{ '/blog/feed.xml' | asset }}" rel="self"/>
+  <link href="{{ settings.site_url }}{{ '/blog/' | asset }}"/>
+  <id>{{ settings.site_url }}{{ '/blog/' | asset }}</id>
+  <updated>{{ (collections.posts[0].date if collections.posts.length else "2026-01-01") | isoDate }}T00:00:00Z</updated>
+  {%- for post in collections.posts | limit(20) %}
+  <entry>
+    <title>{{ post.data.title }}</title>
+    <link href="{{ settings.site_url }}{{ post.url | asset }}"/>
+    <id>{{ settings.site_url }}{{ post.url | asset }}</id>
+    <updated>{{ post.date | isoDate }}T00:00:00Z</updated>
+    <summary>{{ post.data.excerpt }}</summary>
+  </entry>
+  {%- endfor %}
+</feed>
