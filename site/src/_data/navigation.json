@@ -69,6 +69,16 @@
       "category": "",
       "group": "",
       "children": []
+    },
+    {
+      "label": "POV Tech",
+      "mobile_label": "",
+      "type": "link",
+      "link": "https://bassemhachani.github.io/povtech/",
+      "new_tab": true,
+      "category": "",
+      "group": "",
+      "children": []
     }
   ]
 }

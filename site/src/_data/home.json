@@ -164,28 +164,24 @@
       ]
     },
     {
+      "type": "split",
+      "anchor": "ventures",
+      "eyebrow": "// OUR MEDIA BRANDS",
+      "heading": "POV Tech — a Chillout Prod media brand.",
+      "body": "**POV Tech** is the trilingual tech media hub we publish in Arabic, French and English. Born in Tunisia and built for Africa, it covers AI & DeepTech, Fintech, GreenTech, Smart Mobility and Auto / New Tech through articles, field reports, podcasts and the 60-second video series **دقيقة Tech**.\n\nEvery POV Tech story is produced by the same team and pipeline as our client work.",
+      "image": "https://bassemhachani.github.io/povtech/assets/og-image.jpg",
+      "image_side": "left",
+      "button_label": "Visit POV Tech →",
+      "button_link": "https://bassemhachani.github.io/povtech/"
+    },
+    {
       "type": "clients",
       "anchor": "clients",
       "eyebrow": "// TRUSTED BY",
       "logos": [],
       "placeholder_count": 6,
-      "testimonials": [
-        {
-          "quote": "“Sample quote — the cut, grade and delivery all arrived on one schedule.”",
-          "credit": "Creative Director · Brand client",
-          "sample": true
-        },
-        {
-          "quote": "“Sample quote — remote review made approvals painless across time zones.”",
-          "credit": "Head of Content · Media company",
-          "sample": true
-        },
-        {
-          "quote": "“Sample quote — our Shorts output tripled without adding headcount.”",
-          "credit": "Founder · Creator brand",
-          "sample": true
-        }
-      ]
+      "testimonials": [],
+      "hidden": true
     },
     {
       "type": "faq",
