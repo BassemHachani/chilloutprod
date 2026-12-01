@@ -1,0 +1,5 @@
+{%- set width = 'max-w-3xl' if b.width == 'narrow' else ('max-w-7xl' if b.width == 'wide' else 'max-w-5xl') %}{% set pad = 'py-8' %}
+{% include "blocks/_open.njk" %}
+  <figure>{% if b.link %}<a href="{{ b.link | link }}">{% endif %}<img src="{{ b.image }}" alt="{{ b.alt or b.caption }}" loading="lazy" class="w-full rounded-2xl bd">{% if b.link %}</a>{% endif %}{% if b.caption %}<figcaption class="mt-3 text-sm text-zinc-500 text-center">{{ b.caption }}</figcaption>{% endif %}</figure>
+{% include "blocks/_close.njk" %}
+{%- set width = '' %}{% set pad = '' %}

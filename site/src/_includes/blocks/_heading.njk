@@ -1,0 +1,4 @@
+{%- set eyColor = 'text-cyan' if b.eyebrow_color == 'cyan' else 'text-amber' -%}
+{%- if b.eyebrow %}<p class="mono text-xs {{ eyColor }} tracking-widest">{{ b.eyebrow }}</p>{% endif %}
+{%- if b.heading %}<h2 class="{% if b.eyebrow %}mt-3 {% endif %}text-4xl md:text-5xl font-extrabold max-w-3xl">{{ b.heading }}</h2>{% endif %}
+{%- if b.intro %}<div class="mt-4 max-w-2xl text-zinc-400 rich">{{ b.intro | md | safe }}</div>{% endif %}

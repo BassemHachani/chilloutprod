@@ -1,0 +1,17 @@
+{% set pad = 'py-16' %}
+{% include "blocks/_open.njk" %}
+  <div class="relative overflow-hidden rounded-2xl bd bg-card p-10 md:p-14">
+    {%- if b.image %}<img src="{{ b.image }}" alt="" class="absolute inset-0 w-full h-full object-cover opacity-30">{% endif %}
+    <div class="glow absolute -top-24 -right-24 w-[360px] h-[360px] rounded-full bg-amber/25 blur-[100px]"></div>
+    <div class="relative max-w-2xl">
+      {%- if b.eyebrow %}<p class="mono text-xs text-amber tracking-widest">{{ b.eyebrow }}</p>{% endif %}
+      <h2 class="mt-3 text-3xl md:text-5xl font-extrabold">{{ b.heading }}</h2>
+      {%- if b.text %}<p class="mt-4 text-zinc-300 text-lg">{{ b.text }}</p>{% endif %}
+      <div class="mt-8 flex flex-wrap gap-3">
+        {%- if b.button_label %}<a href="{{ b.button_link | link }}" class="bg-amber text-obs font-bold px-6 py-3 rounded-lg hover:brightness-110">{{ b.button_label }}</a>{% endif %}
+        {%- if b.second_label %}<a href="{{ b.second_link | link }}" class="bd px-6 py-3 rounded-lg font-semibold hover:bg-white/5">{{ b.second_label }}</a>{% endif %}
+      </div>
+    </div>
+  </div>
+{% include "blocks/_close.njk" %}
+{% set pad = '' %}

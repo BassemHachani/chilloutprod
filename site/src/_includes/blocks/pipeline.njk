@@ -1,0 +1,9 @@
+{%- set b2 = b %}{% set b = { anchor: b2.anchor, background: b2.background or 'tinted', eyebrow: b2.eyebrow, eyebrow_color: 'cyan', heading: b2.heading, intro: b2.intro } %}
+{% include "blocks/_open.njk" %}
+  {% include "blocks/_heading.njk" %}
+  <div class="mt-12 grid md:grid-cols-{{ b2.steps.length if b2.steps.length < 5 else 4 }} gap-4 relative">
+    {%- for s in b2.steps %}
+    <div class="card p-6 relative"><div class="mono text-4xl font-medium text-amber/80">{{ s.number or (loop.index | pad2) }}</div><h3 class="mt-4 text-xl font-bold">{{ s.title }}</h3><p class="mt-2 text-sm text-zinc-400">{{ s.text }}</p>{% if s.detail %}<p class="mono mt-4 text-[11px] text-cyan">{{ s.detail }}</p>{% endif %}{% if not loop.last %}<span class="hidden md:block absolute -right-3 top-1/2 text-amber z-10">→</span>{% endif %}</div>
+    {%- endfor %}
+  </div>
+{% include "blocks/_close.njk" %}

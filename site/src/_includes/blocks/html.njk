@@ -1,0 +1,6 @@
+{% set pad = 'py-10' %}
+{% include "blocks/_open.njk" %}
+  {% include "blocks/_heading.njk" %}
+  <div class="{% if b.heading or b.eyebrow %}mt-6 {% endif %}">{{ b.code | safe }}</div>
+{% include "blocks/_close.njk" %}
+{% set pad = '' %}

@@ -1,0 +1,4 @@
+{#- section wrapper: background style + anchor id -#}
+{%- set tinted = b.background == 'tinted' -%}
+<section{% if b.anchor %} id="{{ b.anchor }}"{% endif %} class="{{ 'border-y border-white/[.08] bg-card/40' if tinted }}">
+<div class="{{ width or 'max-w-7xl' }} mx-auto px-5 {{ pad or 'py-20' }}">

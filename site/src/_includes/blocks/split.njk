@@ -1,0 +1,10 @@
+{% include "blocks/_open.njk" %}
+  <div class="grid md:grid-cols-2 gap-10 items-center">
+    <div class="{{ 'md:order-2' if b.image_side == 'right' }}">{% if b.video %}<button type="button" data-video="{{ b.video }}" data-title="{{ b.heading }}" class="group relative block w-full aspect-video overflow-hidden rounded-2xl bd">{% endif %}<img src="{{ b.image }}" alt="{{ b.heading }}" loading="lazy" class="w-full rounded-2xl bd object-cover">{% if b.video %}<span class="absolute inset-0 grid place-items-center"><span class="w-14 h-14 rounded-full bg-obs/80 bd grid place-items-center group-hover:bg-amber group-hover:text-obs transition">▶</span></span></button>{% endif %}</div>
+    <div>
+      {% include "blocks/_heading.njk" %}
+      <div class="mt-5 rich">{{ b.body | md | safe }}</div>
+      {%- if b.button_label %}<a href="{{ b.button_link | link }}" class="mt-7 inline-block bg-amber text-obs font-bold px-6 py-3 rounded-lg hover:brightness-110">{{ b.button_label }}</a>{% endif %}
+    </div>
+  </div>
+{% include "blocks/_close.njk" %}

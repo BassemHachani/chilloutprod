@@ -1,0 +1,6 @@
+{% include "blocks/_open.njk" %}
+  {% include "blocks/_heading.njk" %}
+  <div class="mt-8 grid md:grid-cols-3 gap-4">
+    {%- for t in b.items %}<figure class="card p-6"><blockquote class="text-zinc-200">{{ t.quote }}</blockquote><figcaption class="mt-4 flex items-center gap-3">{% if t.photo %}<img src="{{ t.photo }}" alt="" class="w-9 h-9 rounded-full object-cover bd">{% endif %}<span class="mono text-xs text-zinc-500">{{ t.credit }}</span></figcaption></figure>{% endfor %}
+  </div>
+{% include "blocks/_close.njk" %}

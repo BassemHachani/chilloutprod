@@ -1,0 +1,7 @@
+{% include "blocks/_open.njk" %}
+  {% include "blocks/_heading.njk" %}
+  {%- if collections.posts.length %}
+  <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">{% for post in collections.posts | limit(b.limit or 3) %}{% include "partials/post-card.njk" %}{% endfor %}</div>
+  {%- if b.view_all_label %}<a href="/blog/" class="mt-6 inline-block text-amber font-semibold hover:text-white">{{ b.view_all_label }}</a>{% endif %}
+  {%- else %}<p class="mt-6 text-zinc-500">No posts yet.</p>{% endif %}
+{% include "blocks/_close.njk" %}

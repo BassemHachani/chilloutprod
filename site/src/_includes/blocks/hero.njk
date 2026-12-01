@@ -1,0 +1,27 @@
+<section{% if b.anchor %} id="{{ b.anchor }}"{% endif %} class="relative overflow-hidden">
+  {%- if b.background %}<img src="{{ b.background }}" alt="" class="absolute inset-0 w-full h-full object-cover opacity-40"><div class="absolute inset-0 bg-gradient-to-b from-obs/40 via-obs/70 to-obs"></div>{% endif %}
+  <div class="absolute inset-0 grid-bg"></div>
+  {%- if b.glow !== false %}
+  <div class="glow absolute -top-40 left-1/2 -translate-x-1/2 w-[780px] h-[480px] rounded-full bg-amber/25 blur-[120px]"></div>
+  <div class="glow absolute top-40 -right-40 w-[420px] h-[420px] rounded-full bg-cyan/15 blur-[110px]"></div>
+  {%- endif %}
+  <div class="relative max-w-7xl mx-auto px-5 {{ 'pt-20 pb-16 md:pt-28' if b.size != 'small' else 'pt-16 pb-12' }}">
+    {%- if b.eyebrow %}<span class="mono inline-flex items-center gap-2 text-[11px] tracking-wider text-cyan bd rounded-full px-3 py-1.5 bg-cyan/5"><span class="w-2 h-2 rounded-full bg-cyan on-air"></span><span>{{ b.eyebrow }}</span></span>{% endif %}
+    <h1 class="mt-7 {{ 'text-5xl md:text-7xl' if b.size != 'small' else 'text-4xl md:text-6xl' }} font-extrabold leading-[1.02] max-w-4xl"><span>{{ b.title }}</span>{% if b.accent %} <span class="text-amber">{{ b.accent }}</span>{% endif %}</h1>
+    {%- if b.text %}<div class="mt-6 max-w-2xl text-lg text-zinc-400 rich">{{ b.text | md | safe }}</div>{% endif %}
+    {%- if b.buttons.length %}
+    <div class="mt-9 flex flex-wrap gap-3">
+      {%- for btn in b.buttons %}
+      {%- set cls = 'bg-amber text-obs font-bold hover:brightness-110' if btn.style == 'primary' else ('bd font-semibold hover:bg-white/5' if btn.style == 'outline' else 'font-semibold text-cyan hover:bg-cyan/10') %}
+      {%- if btn.video %}<button type="button" data-video="{{ btn.video }}" data-title="{{ btn.label }}" class="{{ cls }} px-6 py-3 rounded-lg">{{ btn.label }}</button>
+      {%- else %}<a href="{{ btn.link | link }}" class="{{ cls }} px-6 py-3 rounded-lg"{% if btn.link | isExternal %} target="_blank" rel="noopener"{% endif %}>{{ btn.label }}</a>{% endif %}
+      {%- endfor %}
+    </div>
+    {%- endif %}
+    {%- if b.stats.length %}
+    <div class="mt-16 grid grid-cols-2 md:grid-cols-{{ b.stats.length if b.stats.length < 5 else 4 }} gap-px bg-white/[.08] bd rounded-xl overflow-hidden">
+      {%- for s in b.stats %}<div class="bg-obs p-5"><div class="mono text-amber text-xl font-medium">{{ s.value }}</div><div class="text-sm text-zinc-400 mt-1">{{ s.label }}</div></div>{% endfor %}
+    </div>
+    {%- endif %}
+  </div>
+</section>

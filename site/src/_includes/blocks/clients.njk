@@ -1,0 +1,17 @@
+{%- set b2 = b %}{% set b = { anchor: b2.anchor, background: b2.background or 'tinted' } %}
+{% include "blocks/_open.njk" %}
+  {%- if b2.eyebrow %}<p class="mono text-xs text-cyan tracking-widest">{{ b2.eyebrow }}{% if not b2.logos.length %} <span class="text-zinc-500">· SAMPLE PLACEHOLDERS — REPLACE WITH REAL CLIENTS</span>{% endif %}</p>{% endif %}
+  {%- if b2.heading %}<h2 class="mt-3 text-4xl font-extrabold">{{ b2.heading }}</h2>{% endif %}
+  <div class="mt-6 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
+    {%- if b2.logos.length %}
+    {%- for l in b2.logos %}<div class="bd rounded-lg h-16 grid place-items-center p-2">{% if l.link %}<a href="{{ l.link }}" target="_blank" rel="noopener">{% endif %}<img src="{{ l.image }}" alt="{{ l.name }}" loading="lazy" class="max-w-full max-h-12 object-contain">{% if l.link %}</a>{% endif %}</div>{% endfor %}
+    {%- else %}
+    {%- for i in range(0, b2.placeholder_count or 6) %}<div class="bd rounded-lg h-16 grid place-items-center mono text-xs text-zinc-500">CLIENT LOGO</div>{% endfor %}
+    {%- endif %}
+  </div>
+  {%- if b2.testimonials.length %}
+  <div class="mt-10 grid md:grid-cols-3 gap-4">
+    {%- for t in b2.testimonials %}<figure class="card p-6">{% if t.sample %}<span class="mono text-[10px] text-amber">SAMPLE</span>{% endif %}<blockquote class="mt-3 text-zinc-200">{{ t.quote }}</blockquote><figcaption class="mt-4 mono text-xs text-zinc-500">{{ t.credit }}</figcaption></figure>{% endfor %}
+  </div>
+  {%- endif %}
+{% include "blocks/_close.njk" %}

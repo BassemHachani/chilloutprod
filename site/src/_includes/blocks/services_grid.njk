@@ -1,0 +1,13 @@
+{%- set list = collections.services if not b.category else (collections.services | where("category", b.category)) -%}
+{% include "blocks/_open.njk" %}
+  {% include "blocks/_heading.njk" %}
+  <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+    {%- for s in list | limit(b.limit) %}
+    {%- set href = s.url if s.data.detail_page else '/#svc-' + s.data.slug %}
+    <a href="{{ href }}" class="card overflow-hidden flex flex-col group">
+      <div class="aspect-video overflow-hidden bg-obs">{% if s.data.image %}<img src="{{ s.data.image }}" alt="{{ s.data.title }}" loading="lazy" class="zoom w-full h-full object-cover">{% else %}<img data-svc-img="{{ s.data.slug }}" alt="" class="zoom w-full h-full object-cover">{% endif %}</div>
+      <div class="p-6"><p class="mono text-[10px] text-zinc-500 uppercase tracking-wider">{{ (categories.categories | findBy("id", s.data.category)).name }}</p><h3 class="mt-1 text-xl font-bold group-hover:text-amber">{{ s.data.title }}</h3><p class="mt-2 text-sm text-zinc-400">{{ s.data.description }}</p><p class="mono mt-4 text-xs text-zinc-400">⏱ {{ s.data.turnaround }}</p></div>
+    </a>
+    {%- endfor %}
+  </div>
+{% include "blocks/_close.njk" %}

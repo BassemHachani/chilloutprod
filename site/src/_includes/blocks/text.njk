@@ -1,0 +1,6 @@
+{%- set width = 'max-w-3xl' if b.width != 'wide' else 'max-w-5xl' %}{% set pad = 'py-12' %}
+{% include "blocks/_open.njk" %}
+  {% include "blocks/_heading.njk" %}
+  <div class="{% if b.heading or b.eyebrow %}mt-6 {% endif %}rich{% if b.align == 'center' %} rich-center{% endif %}">{{ b.body | md | safe }}</div>
+{% include "blocks/_close.njk" %}
+{%- set width = '' %}{% set pad = '' %}

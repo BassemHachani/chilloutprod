@@ -1,0 +1,8 @@
+{% set pad = 'py-12' %}
+{% include "blocks/_open.njk" %}
+  {% include "blocks/_heading.njk" %}
+  <div class="{% if b.heading or b.eyebrow %}mt-8 {% endif %}grid grid-cols-2 md:grid-cols-{{ b.columns or 3 }} gap-3">
+    {%- for g in b.images %}<figure class="group"><a href="{{ g.image }}" target="_blank" rel="noopener" class="block aspect-[4/3] overflow-hidden rounded-xl bd"><img src="{{ g.image }}" alt="{{ g.caption }}" loading="lazy" class="zoom w-full h-full object-cover group-hover:scale-105"></a>{% if g.caption %}<figcaption class="mt-2 text-xs text-zinc-500">{{ g.caption }}</figcaption>{% endif %}</figure>{% endfor %}
+  </div>
+{% include "blocks/_close.njk" %}
+{% set pad = '' %}

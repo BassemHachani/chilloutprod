@@ -1,0 +1,7 @@
+{% include "blocks/_open.njk" %}
+  {% include "blocks/_heading.njk" %}
+  <div id="tabs" data-all-label="{{ b.all_label or 'All Services' }}" class="mt-8 flex flex-wrap gap-2" role="tablist"></div>
+  <div id="cards" class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+    <noscript>{% for s in collections.services %}<article class="card p-6"><h3 class="text-xl font-bold">{{ s.data.title }}</h3><p class="mt-2 text-sm text-zinc-400">{{ s.data.description }}</p></article>{% endfor %}</noscript>
+  </div>
+{% include "blocks/_close.njk" %}

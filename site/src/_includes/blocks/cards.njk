@@ -1,0 +1,11 @@
+{% include "blocks/_open.njk" %}
+  {% include "blocks/_heading.njk" %}
+  <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-{{ b.columns or 3 }} gap-4">
+    {%- for x in b.items %}
+    {%- if x.link %}<a href="{{ x.link | link }}" class="card overflow-hidden flex flex-col group">{% else %}<div class="card overflow-hidden flex flex-col">{% endif %}
+      {%- if x.image %}<div class="aspect-video overflow-hidden"><img src="{{ x.image }}" alt="" loading="lazy" class="zoom w-full h-full object-cover"></div>{% endif %}
+      <div class="p-6">{% if x.icon %}<div class="mono text-amber text-2xl">{{ x.icon }}</div>{% endif %}<h3 class="{% if x.icon %}mt-3 {% endif %}text-xl font-bold{% if x.link %} group-hover:text-amber{% endif %}">{{ x.title }}</h3>{% if x.text %}<div class="mt-2 text-sm text-zinc-400 rich">{{ x.text | md | safe }}</div>{% endif %}{% if x.link %}<p class="mt-4 text-sm font-semibold text-cyan">{{ x.link_label or 'Learn more' }} →</p>{% endif %}</div>
+    {%- if x.link %}</a>{% else %}</div>{% endif %}
+    {%- endfor %}
+  </div>
+{% include "blocks/_close.njk" %}
