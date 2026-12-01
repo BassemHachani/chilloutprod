@@ -1,40 +1,74 @@
 {
   "items": [
     {
-      "label": "Web Design & Development",
-      "type": "menu_group",
-      "group": "web"
-    },
-    {
-      "label": "Print Design",
-      "type": "menu_group",
-      "group": "print"
+      "label": "Video Production",
+      "mobile_label": "",
+      "type": "category",
+      "link": "",
+      "new_tab": false,
+      "category": "prod",
+      "group": "",
+      "children": []
     },
     {
       "label": "Post-Production",
+      "mobile_label": "",
       "type": "category",
-      "category": "post"
-    },
-    {
-      "label": "Video Production",
-      "type": "category",
-      "category": "prod"
+      "link": "",
+      "new_tab": false,
+      "category": "post",
+      "group": "",
+      "children": []
     },
     {
       "label": "Digital & Social Media",
+      "mobile_label": "",
       "type": "category",
-      "category": "dig"
+      "link": "",
+      "new_tab": false,
+      "category": "dig",
+      "group": "",
+      "children": []
+    },
+    {
+      "label": "Web Design & Development",
+      "mobile_label": "",
+      "type": "menu_group",
+      "link": "",
+      "new_tab": false,
+      "category": "",
+      "group": "web",
+      "children": []
+    },
+    {
+      "label": "Print Design",
+      "mobile_label": "",
+      "type": "menu_group",
+      "link": "",
+      "new_tab": false,
+      "category": "",
+      "group": "print",
+      "children": []
     },
     {
       "label": "Workflow",
+      "mobile_label": "Remote Workflow",
       "type": "link",
       "link": "#pipeline",
-      "mobile_label": "Remote Workflow"
+      "new_tab": false,
+      "category": "",
+      "group": "",
+      "children": []
     },
     {
       "label": "Portfolio",
+      "mobile_label": "",
       "type": "link",
-      "link": "#portfolio"
+      "link": "#portfolio",
+      "new_tab": false,
+      "category": "",
+      "group": "",
+      "children": []
     }
   ]
 }
