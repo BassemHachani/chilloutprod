@@ -71,6 +71,16 @@
       "children": []
     },
     {
+      "label": "About",
+      "mobile_label": "",
+      "type": "link",
+      "link": "/about/",
+      "new_tab": false,
+      "category": "",
+      "group": "",
+      "children": []
+    },
+    {
       "label": "POV Tech",
       "mobile_label": "",
       "type": "link",

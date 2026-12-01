@@ -53,6 +53,10 @@
         "link": "/"
       },
       {
+        "label": "About",
+        "link": "/about/"
+      },
+      {
         "label": "Remote Workflow",
         "link": "#pipeline"
       },
