@@ -11,7 +11,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "src/admin/config.yml"
 REPO = "BassemHachani/chilloutprod"
 SITE_URL = "https://bassemhachani.github.io/chilloutprod"
-AUTH_URL = "https://REPLACE-WITH-YOUR-WORKER.workers.dev"  # set after the login worker is created
+# Sign-in: Sveltia CMS with a GitHub personal access token (no login server needed).
 
 
 # ---------- field helpers ----------
@@ -265,7 +265,7 @@ collections = [
 ]
 
 config = {
-    "backend": {"name": "github", "repo": REPO, "branch": "main", "base_url": AUTH_URL, "auth_endpoint": "auth",
+    "backend": {"name": "github", "repo": REPO, "branch": "main",
                 "commit_messages": {"create": "CMS: create {{collection}} “{{slug}}”", "update": "CMS: update {{collection}} “{{slug}}”",
                                     "delete": "CMS: delete {{collection}} “{{slug}}”", "uploadMedia": "CMS: upload “{{path}}”", "deleteMedia": "CMS: delete “{{path}}”"}},
     "site_url": SITE_URL, "display_url": SITE_URL, "logo_url": SITE_URL + "/assets/chillout-prod-mark.svg",
