@@ -1,0 +1,9 @@
+---
+layout: layouts/base.njk
+permalink: /
+eleventyComputed:
+  seo_title: "{{ home.seo_title }}"
+  seo_description: "{{ home.seo_description }}"
+---
+<span id="home" hidden></span>
+{%- set blocksList = home.sections %}{% include "partials-blocks.njk" %}
